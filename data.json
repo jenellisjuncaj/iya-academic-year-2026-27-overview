@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T22:53:26.098Z",
+  "generatedAt": "2026-11-29T00:15:40.278Z",
   "terms": {
     "spring": {
       "rows": [
@@ -160,7 +160,7 @@
           "prefix": "IDSN",
           "number": "545",
           "title": "Integrative Project",
-          "enrolled": 13,
+          "enrolled": 12,
           "capacity": 32,
           "credits": 3
         },
@@ -410,7 +410,7 @@
           "prefix": "ACAD",
           "number": "181",
           "title": "Disruptive Innovation",
-          "enrolled": 41,
+          "enrolled": 42,
           "capacity": 50,
           "credits": 4
         },
@@ -440,7 +440,7 @@
           "prefix": "ACAD",
           "number": "188",
           "title": "Modeling Products with Solidworks",
-          "enrolled": 13,
+          "enrolled": 16,
           "capacity": 32,
           "credits": 2
         },
@@ -676,33 +676,33 @@
         }
       ],
       "totals": {
-        "enrollment": 1447,
+        "enrollment": 1450,
         "capacity": 2424,
-        "available": 977,
+        "available": 974,
         "sections": 67,
-        "sch": 4826,
+        "sch": 4833,
         "omittedSections": 3,
         "omittedEnrollment": 3
       },
       "reference": {
-        "enrollment": 1447,
+        "enrollment": 1450,
         "capacity": 2424,
-        "available": 977,
+        "available": 974,
         "sections": 67,
-        "sch": 4826,
+        "sch": 4833,
         "omittedSections": 3,
         "omittedEnrollment": 3
       },
       "excluded": [],
       "mismatches": [],
-      "snapshot": "11/27/2026, 11:21:51 AM PST",
+      "snapshot": "11/28/2026, 4:07:31 PM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "7835cf20e79183d18a7a094ef11489998d985354",
-      "snapshotAt": "2026-11-27T19:21:51.000Z",
-      "importedAt": "2026-11-28T22:53:26.093Z",
+      "commit": "af3df8b534c711aa32e40398c920ba2dd3085d6c",
+      "snapshotAt": "2026-11-29T00:07:31.000Z",
+      "importedAt": "2026-11-29T00:15:40.214Z",
       "error": null
     },
     "fall": {
@@ -1574,7 +1574,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "22693366631682bad37f9f40bf98ec5fecc959f6",
       "snapshotAt": "2026-11-20T18:16:00.000Z",
-      "importedAt": "2026-11-28T22:53:26.098Z",
+      "importedAt": "2026-11-29T00:15:40.278Z",
       "error": null
     }
   },

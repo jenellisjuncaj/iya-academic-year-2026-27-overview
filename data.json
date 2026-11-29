@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T13:38:26.061Z",
+  "generatedAt": "2026-11-29T17:44:22.788Z",
   "terms": {
     "spring": {
       "rows": [
@@ -80,7 +80,7 @@
           "prefix": "IDSN",
           "number": "524",
           "title": "Physical Product Design",
-          "enrolled": 10,
+          "enrolled": 11,
           "capacity": 40,
           "credits": 4
         },
@@ -140,7 +140,7 @@
           "prefix": "IDSN",
           "number": "542",
           "title": "Introduction to Machine Intelligence",
-          "enrolled": 3,
+          "enrolled": 4,
           "capacity": 30,
           "credits": 4
         },
@@ -220,7 +220,7 @@
           "prefix": "IDSN",
           "number": "567",
           "title": "Materials Science for Product Design",
-          "enrolled": 12,
+          "enrolled": 13,
           "capacity": 22,
           "credits": 4
         },
@@ -250,7 +250,7 @@
           "prefix": "IDSN",
           "number": "579",
           "title": "Social Media Incubator: Data-Driven Growth for Founders",
-          "enrolled": 12,
+          "enrolled": 13,
           "capacity": 15,
           "credits": 2
         },
@@ -280,7 +280,7 @@
           "prefix": "IDSN",
           "number": "598",
           "title": "Future Fashion - Sustainable Systems and Strategies",
-          "enrolled": 20,
+          "enrolled": 21,
           "capacity": 32,
           "credits": 4
         },
@@ -560,7 +560,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 97,
+          "enrolled": 98,
           "capacity": 160,
           "credits": 4
         },
@@ -676,33 +676,33 @@
         }
       ],
       "totals": {
-        "enrollment": 1450,
+        "enrollment": 1456,
         "capacity": 2424,
-        "available": 974,
+        "available": 968,
         "sections": 67,
-        "sch": 4833,
+        "sch": 4855,
         "omittedSections": 3,
         "omittedEnrollment": 3
       },
       "reference": {
-        "enrollment": 1450,
+        "enrollment": 1456,
         "capacity": 2424,
-        "available": 974,
+        "available": 968,
         "sections": 67,
-        "sch": 4833,
+        "sch": 4855,
         "omittedSections": 3,
         "omittedEnrollment": 3
       },
       "excluded": [],
       "mismatches": [],
-      "snapshot": "11/28/2026, 4:07:31 PM PST",
+      "snapshot": "11/29/2026, 9:42:15 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "af3df8b534c711aa32e40398c920ba2dd3085d6c",
-      "snapshotAt": "2026-11-29T00:07:31.000Z",
-      "importedAt": "2026-11-29T13:38:25.967Z",
+      "commit": "f6e2eb052376e7845e90a4350f30399ab1b39736",
+      "snapshotAt": "2026-11-29T17:42:15.000Z",
+      "importedAt": "2026-11-29T17:44:22.628Z",
       "error": null
     },
     "fall": {
@@ -1574,7 +1574,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "22693366631682bad37f9f40bf98ec5fecc959f6",
       "snapshotAt": "2026-11-20T18:16:00.000Z",
-      "importedAt": "2026-11-29T13:38:26.061Z",
+      "importedAt": "2026-11-29T17:44:22.788Z",
       "error": null
     }
   },

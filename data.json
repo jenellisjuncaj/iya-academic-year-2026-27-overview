@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T07:08:49.976Z",
+  "generatedAt": "2026-12-01T15:49:28.280Z",
   "terms": {
     "spring": {
       "rows": [
@@ -130,7 +130,7 @@
           "prefix": "IDSN",
           "number": "539",
           "title": "Extended Reality Development",
-          "enrolled": 13,
+          "enrolled": 14,
           "capacity": 24,
           "credits": 4
         },
@@ -141,7 +141,7 @@
           "number": "542",
           "title": "Introduction to Machine Intelligence",
           "enrolled": 6,
-          "capacity": 30,
+          "capacity": 20,
           "credits": 4
         },
         {
@@ -250,7 +250,7 @@
           "prefix": "IDSN",
           "number": "579",
           "title": "Social Media Incubator: Data-Driven Growth for Founders",
-          "enrolled": 13,
+          "enrolled": 14,
           "capacity": 15,
           "credits": 2
         },
@@ -263,6 +263,16 @@
           "enrolled": 10,
           "capacity": 30,
           "credits": 4
+        },
+        {
+          "id": "20271:34172",
+          "section": "34172",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "credits": null
         },
         {
           "id": "20271:34173",
@@ -330,7 +340,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 21,
+          "enrolled": 22,
           "capacity": 28,
           "credits": 2
         },
@@ -380,7 +390,7 @@
           "prefix": "ACAD",
           "number": "176",
           "title": "Rapid Visualization",
-          "enrolled": 20,
+          "enrolled": 19,
           "capacity": 32,
           "credits": 4
         },
@@ -410,7 +420,7 @@
           "prefix": "ACAD",
           "number": "181",
           "title": "Disruptive Innovation",
-          "enrolled": 45,
+          "enrolled": 49,
           "capacity": 50,
           "credits": 4
         },
@@ -440,7 +450,7 @@
           "prefix": "ACAD",
           "number": "188",
           "title": "Modeling Products with Solidworks",
-          "enrolled": 16,
+          "enrolled": 17,
           "capacity": 32,
           "credits": 2
         },
@@ -676,33 +686,33 @@
         }
       ],
       "totals": {
-        "enrollment": 1466,
-        "capacity": 2424,
-        "available": 958,
-        "sections": 67,
-        "sch": 4888,
-        "omittedSections": 3,
-        "omittedEnrollment": 3
+        "enrollment": 1474,
+        "capacity": 2415,
+        "available": 941,
+        "sections": 68,
+        "sch": 4910,
+        "omittedSections": 4,
+        "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1466,
-        "capacity": 2424,
-        "available": 958,
-        "sections": 67,
-        "sch": 4888,
-        "omittedSections": 3,
-        "omittedEnrollment": 3
+        "enrollment": 1474,
+        "capacity": 2415,
+        "available": 941,
+        "sections": 68,
+        "sch": 4910,
+        "omittedSections": 4,
+        "omittedEnrollment": 4
       },
       "excluded": [],
       "mismatches": [],
-      "snapshot": "11/30/2026, 11:49:37 AM PST",
+      "snapshot": "12/1/2026, 7:48:38 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "cef135e53a4d00127d07a4bbdc23f0882bc25ce1",
-      "snapshotAt": "2026-11-30T19:49:37.000Z",
-      "importedAt": "2026-12-01T07:08:49.838Z",
+      "commit": "f98d596114c0d1566fc96b6f184c333f0934c2a1",
+      "snapshotAt": "2026-12-01T15:48:38.000Z",
+      "importedAt": "2026-12-01T15:49:28.036Z",
       "error": null
     },
     "fall": {
@@ -1574,7 +1584,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "16234ba08d1c127bd0f17e8a1d6b8bb3350750ca",
       "snapshotAt": "2026-11-20T18:16:00.000Z",
-      "importedAt": "2026-12-01T07:08:49.976Z",
+      "importedAt": "2026-12-01T15:49:28.280Z",
       "error": null
     }
   },

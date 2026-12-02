@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:48:28.052Z",
+  "generatedAt": "2026-12-02T16:53:01.992Z",
   "terms": {
     "spring": {
       "rows": [
@@ -40,7 +40,7 @@
           "prefix": "IDSN",
           "number": "521",
           "title": "Designing Brand Identity for Startups",
-          "enrolled": 15,
+          "enrolled": 16,
           "capacity": 25,
           "credits": 2
         },
@@ -90,7 +90,7 @@
           "prefix": "IDSN",
           "number": "528",
           "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
-          "enrolled": 13,
+          "enrolled": 15,
           "capacity": 25,
           "credits": 2
         },
@@ -130,7 +130,7 @@
           "prefix": "IDSN",
           "number": "539",
           "title": "Extended Reality Development",
-          "enrolled": 14,
+          "enrolled": 15,
           "capacity": 24,
           "credits": 4
         },
@@ -170,7 +170,7 @@
           "prefix": "IDSN",
           "number": "545",
           "title": "Integrative Project",
-          "enrolled": 25,
+          "enrolled": 24,
           "capacity": 32,
           "credits": 3
         },
@@ -250,7 +250,7 @@
           "prefix": "IDSN",
           "number": "579",
           "title": "Social Media Incubator: Data-Driven Growth for Founders",
-          "enrolled": 14,
+          "enrolled": 15,
           "capacity": 15,
           "credits": 2
         },
@@ -285,6 +285,16 @@
           "credits": null
         },
         {
+          "id": "20271:34174",
+          "section": "34174",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 1,
+          "credits": null
+        },
+        {
           "id": "20271:34185",
           "section": "34185",
           "prefix": "IDSN",
@@ -300,7 +310,7 @@
           "prefix": "IDSN",
           "number": "598",
           "title": "Future Fashion - Sustainable Systems and Strategies",
-          "enrolled": 8,
+          "enrolled": 7,
           "capacity": 25,
           "credits": 4
         },
@@ -320,7 +330,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 8,
+          "enrolled": 10,
           "capacity": 40,
           "credits": 4
         },
@@ -350,7 +360,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 12,
+          "enrolled": 13,
           "capacity": 30,
           "credits": 4
         },
@@ -380,7 +390,7 @@
           "prefix": "ACAD",
           "number": "174",
           "title": "Innovators Forum",
-          "enrolled": 68,
+          "enrolled": 69,
           "capacity": 90,
           "credits": 2
         },
@@ -420,8 +430,8 @@
           "prefix": "ACAD",
           "number": "181",
           "title": "Disruptive Innovation",
-          "enrolled": 49,
-          "capacity": 50,
+          "enrolled": 52,
+          "capacity": 76,
           "credits": 4
         },
         {
@@ -450,7 +460,7 @@
           "prefix": "ACAD",
           "number": "188",
           "title": "Modeling Products with Solidworks",
-          "enrolled": 17,
+          "enrolled": 18,
           "capacity": 32,
           "credits": 2
         },
@@ -460,7 +470,7 @@
           "prefix": "ACAD",
           "number": "207",
           "title": "Narrative Technology and the Human Experience",
-          "enrolled": 23,
+          "enrolled": 24,
           "capacity": 32,
           "credits": 4
         },
@@ -510,7 +520,7 @@
           "prefix": "ACAD",
           "number": "260",
           "title": "Introduction to Healthcare Innovation",
-          "enrolled": 27,
+          "enrolled": 29,
           "capacity": 32,
           "credits": 4
         },
@@ -540,7 +550,7 @@
           "prefix": "ACAD",
           "number": "281",
           "title": "Constructing Experiences",
-          "enrolled": 32,
+          "enrolled": 33,
           "capacity": 64,
           "credits": 4
         },
@@ -570,7 +580,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 99,
+          "enrolled": 101,
           "capacity": 160,
           "credits": 4
         },
@@ -600,7 +610,7 @@
           "prefix": "ACAD",
           "number": "360",
           "title": "Design Strategy: Problem Solving for Organizations",
-          "enrolled": 70,
+          "enrolled": 71,
           "capacity": 90,
           "credits": 4
         },
@@ -610,7 +620,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 21,
+          "enrolled": 22,
           "capacity": 40,
           "credits": 2
         },
@@ -686,33 +696,33 @@
         }
       ],
       "totals": {
-        "enrollment": 1474,
-        "capacity": 2415,
-        "available": 941,
-        "sections": 68,
-        "sch": 4910,
-        "omittedSections": 4,
+        "enrollment": 1493,
+        "capacity": 2442,
+        "available": 949,
+        "sections": 69,
+        "sch": 4973,
+        "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1474,
-        "capacity": 2415,
-        "available": 941,
-        "sections": 68,
-        "sch": 4910,
-        "omittedSections": 4,
+        "enrollment": 1493,
+        "capacity": 2442,
+        "available": 949,
+        "sections": 69,
+        "sch": 4973,
+        "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "excluded": [],
       "mismatches": [],
-      "snapshot": "12/1/2026, 7:48:38 AM PST",
+      "snapshot": "12/2/2026, 8:51:16 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "f98d596114c0d1566fc96b6f184c333f0934c2a1",
-      "snapshotAt": "2026-12-01T15:48:38.000Z",
-      "importedAt": "2026-12-02T04:48:27.872Z",
+      "commit": "0071132e5b03e947b861b6b9ba2f38e3083a4ed7",
+      "snapshotAt": "2026-12-02T16:51:16.000Z",
+      "importedAt": "2026-12-02T16:53:01.825Z",
       "error": null
     },
     "fall": {
@@ -1584,7 +1594,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "16234ba08d1c127bd0f17e8a1d6b8bb3350750ca",
       "snapshotAt": "2026-11-20T18:16:00.000Z",
-      "importedAt": "2026-12-02T04:48:28.052Z",
+      "importedAt": "2026-12-02T16:53:01.992Z",
       "error": null
     }
   },

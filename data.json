@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:24:07.736Z",
+  "generatedAt": "2026-12-03T15:36:18.505Z",
   "terms": {
     "spring": {
       "rows": [
@@ -10,7 +10,7 @@
           "prefix": "IDSN",
           "number": "515",
           "title": "Professional Practices Residential",
-          "enrolled": 39,
+          "enrolled": 40,
           "capacity": 40,
           "credits": 2
         },
@@ -130,7 +130,7 @@
           "prefix": "IDSN",
           "number": "539",
           "title": "Extended Reality Development",
-          "enrolled": 15,
+          "enrolled": 16,
           "capacity": 24,
           "credits": 4
         },
@@ -140,7 +140,7 @@
           "prefix": "IDSN",
           "number": "542",
           "title": "Introduction to Machine Intelligence",
-          "enrolled": 6,
+          "enrolled": 7,
           "capacity": 20,
           "credits": 4
         },
@@ -230,7 +230,7 @@
           "prefix": "IDSN",
           "number": "572",
           "title": "Embedded Computing for Human Performance",
-          "enrolled": 15,
+          "enrolled": 14,
           "capacity": 24,
           "credits": 4
         },
@@ -310,7 +310,7 @@
           "prefix": "IDSN",
           "number": "598",
           "title": "Future Fashion - Sustainable Systems and Strategies",
-          "enrolled": 7,
+          "enrolled": 6,
           "capacity": 25,
           "credits": 4
         },
@@ -330,7 +330,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 10,
+          "enrolled": 11,
           "capacity": 40,
           "credits": 4
         },
@@ -430,7 +430,7 @@
           "prefix": "ACAD",
           "number": "181",
           "title": "Disruptive Innovation",
-          "enrolled": 52,
+          "enrolled": 53,
           "capacity": 76,
           "credits": 4
         },
@@ -460,7 +460,7 @@
           "prefix": "ACAD",
           "number": "188",
           "title": "Modeling Products with Solidworks",
-          "enrolled": 18,
+          "enrolled": 19,
           "capacity": 32,
           "credits": 2
         },
@@ -472,16 +472,6 @@
           "title": "Narrative Technology and the Human Experience",
           "enrolled": 24,
           "capacity": 32,
-          "credits": 4
-        },
-        {
-          "id": "20271:10230",
-          "section": "10230",
-          "prefix": "ACAD",
-          "number": "222",
-          "title": "Introduction to Machine Intelligence",
-          "enrolled": 11,
-          "capacity": 24,
           "credits": 4
         },
         {
@@ -610,7 +600,7 @@
           "prefix": "ACAD",
           "number": "360",
           "title": "Design Strategy: Problem Solving for Organizations",
-          "enrolled": 71,
+          "enrolled": 70,
           "capacity": 90,
           "credits": 4
         },
@@ -620,7 +610,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 22,
+          "enrolled": 24,
           "capacity": 40,
           "credits": 2
         },
@@ -630,7 +620,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 14,
+          "enrolled": 13,
           "capacity": 25,
           "credits": 2
         },
@@ -660,7 +650,7 @@
           "prefix": "ACAD",
           "number": "432",
           "title": "Collaborative Prototyping in Health Innovation",
-          "enrolled": 19,
+          "enrolled": 20,
           "capacity": 24,
           "credits": 4
         },
@@ -670,7 +660,7 @@
           "prefix": "ACAD",
           "number": "445",
           "title": "Designing Products For Licensing",
-          "enrolled": 27,
+          "enrolled": 26,
           "capacity": 40,
           "credits": 4
         },
@@ -696,33 +686,33 @@
         }
       ],
       "totals": {
-        "enrollment": 1493,
-        "capacity": 2442,
-        "available": 949,
-        "sections": 69,
-        "sch": 4973,
+        "enrollment": 1486,
+        "capacity": 2418,
+        "available": 932,
+        "sections": 68,
+        "sch": 4939,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1493,
-        "capacity": 2442,
-        "available": 949,
-        "sections": 69,
-        "sch": 4973,
+        "enrollment": 1486,
+        "capacity": 2418,
+        "available": 932,
+        "sections": 68,
+        "sch": 4939,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "excluded": [],
       "mismatches": [],
-      "snapshot": "12/2/2026, 8:51:16 AM PST",
+      "snapshot": "12/3/2026, 7:36:06 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "0071132e5b03e947b861b6b9ba2f38e3083a4ed7",
-      "snapshotAt": "2026-12-02T16:51:16.000Z",
-      "importedAt": "2026-12-03T05:24:07.709Z",
+      "commit": "593448601d0d9da5e459c8b2a5540c384415f6b0",
+      "snapshotAt": "2026-12-03T15:36:06.000Z",
+      "importedAt": "2026-12-03T15:36:18.176Z",
       "error": null
     },
     "fall": {
@@ -1594,7 +1584,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "16234ba08d1c127bd0f17e8a1d6b8bb3350750ca",
       "snapshotAt": "2026-11-20T18:16:00.000Z",
-      "importedAt": "2026-12-03T05:24:07.736Z",
+      "importedAt": "2026-12-03T15:36:18.505Z",
       "error": null
     }
   },

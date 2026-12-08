@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T05:16:21.861Z",
+  "generatedAt": "2026-12-08T13:56:59.692Z",
   "terms": {
     "spring": {
       "rows": [
@@ -21,7 +21,7 @@
           "number": "515",
           "title": "Professional Practices Residential",
           "enrolled": 30,
-          "capacity": 40,
+          "capacity": 39,
           "credits": 2
         },
         {
@@ -41,7 +41,7 @@
           "number": "521",
           "title": "Designing Brand Identity for Startups",
           "enrolled": 17,
-          "capacity": 25,
+          "capacity": 24,
           "credits": 2
         },
         {
@@ -90,7 +90,7 @@
           "prefix": "IDSN",
           "number": "528",
           "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
-          "enrolled": 15,
+          "enrolled": 16,
           "capacity": 25,
           "credits": 2
         },
@@ -140,7 +140,7 @@
           "prefix": "IDSN",
           "number": "542",
           "title": "Introduction to Machine Intelligence",
-          "enrolled": 8,
+          "enrolled": 10,
           "capacity": 20,
           "credits": 4
         },
@@ -150,7 +150,7 @@
           "prefix": "IDSN",
           "number": "543",
           "title": "Augmented Intelligence",
-          "enrolled": 23,
+          "enrolled": 24,
           "capacity": 32,
           "credits": 4
         },
@@ -181,7 +181,7 @@
           "number": "546",
           "title": "Integrative Studio",
           "enrolled": 16,
-          "capacity": 30,
+          "capacity": 29,
           "credits": 2
         },
         {
@@ -330,7 +330,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 11,
+          "enrolled": 10,
           "capacity": 40,
           "credits": 4
         },
@@ -430,7 +430,7 @@
           "prefix": "ACAD",
           "number": "181",
           "title": "Disruptive Innovation",
-          "enrolled": 64,
+          "enrolled": 65,
           "capacity": 76,
           "credits": 4
         },
@@ -510,7 +510,7 @@
           "prefix": "ACAD",
           "number": "260",
           "title": "Introduction to Healthcare Innovation",
-          "enrolled": 29,
+          "enrolled": 28,
           "capacity": 32,
           "credits": 4
         },
@@ -540,7 +540,7 @@
           "prefix": "ACAD",
           "number": "281",
           "title": "Constructing Experiences",
-          "enrolled": 33,
+          "enrolled": 36,
           "capacity": 64,
           "credits": 4
         },
@@ -560,7 +560,7 @@
           "prefix": "ACAD",
           "number": "307",
           "title": "Punk, Counterculture, and the Do-It-Yourself (DIY) Ethos",
-          "enrolled": 25,
+          "enrolled": 26,
           "capacity": 93,
           "credits": 4
         },
@@ -570,7 +570,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 112,
+          "enrolled": 113,
           "capacity": 160,
           "credits": 4
         },
@@ -590,7 +590,7 @@
           "prefix": "ACAD",
           "number": "325",
           "title": "Human Technology Interaction and the User Experience",
-          "enrolled": 14,
+          "enrolled": 15,
           "capacity": 32,
           "credits": 4
         },
@@ -600,7 +600,7 @@
           "prefix": "ACAD",
           "number": "360",
           "title": "Design Strategy: Problem Solving for Organizations",
-          "enrolled": 71,
+          "enrolled": 72,
           "capacity": 90,
           "credits": 4
         },
@@ -660,7 +660,7 @@
           "prefix": "ACAD",
           "number": "445",
           "title": "Designing Products For Licensing",
-          "enrolled": 26,
+          "enrolled": 27,
           "capacity": 40,
           "credits": 4
         },
@@ -686,33 +686,33 @@
         }
       ],
       "totals": {
-        "enrollment": 1527,
-        "capacity": 2418,
-        "available": 891,
+        "enrollment": 1538,
+        "capacity": 2415,
+        "available": 877,
         "sections": 68,
-        "sch": 5091,
+        "sch": 5133,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1527,
-        "capacity": 2418,
-        "available": 891,
+        "enrollment": 1538,
+        "capacity": 2415,
+        "available": 877,
         "sections": 68,
-        "sch": 5091,
+        "sch": 5133,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "excluded": [],
       "mismatches": [],
-      "snapshot": "12/7/2026, 7:31:51 AM PST",
+      "snapshot": "12/8/2026, 5:56:37 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "4659ffcfc3f8ac4f1fb8e77c99ee3af193177ed1",
-      "snapshotAt": "2026-12-07T15:31:51.000Z",
-      "importedAt": "2026-12-08T05:16:21.819Z",
+      "commit": "f1711b52fbf94247e29536eac6878cc14363f40c",
+      "snapshotAt": "2026-12-08T13:56:37.000Z",
+      "importedAt": "2026-12-08T13:56:59.246Z",
       "error": null
     },
     "fall": {
@@ -1584,7 +1584,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "16234ba08d1c127bd0f17e8a1d6b8bb3350750ca",
       "snapshotAt": "2026-11-20T18:16:00.000Z",
-      "importedAt": "2026-12-08T05:16:21.861Z",
+      "importedAt": "2026-12-08T13:56:59.692Z",
       "error": null
     }
   },

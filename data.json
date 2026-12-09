@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T02:49:49.598Z",
+  "generatedAt": "2026-12-09T14:26:31.817Z",
   "terms": {
     "spring": {
       "rows": [
@@ -90,7 +90,7 @@
           "prefix": "IDSN",
           "number": "528",
           "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
-          "enrolled": 16,
+          "enrolled": 18,
           "capacity": 25,
           "credits": 2
         },
@@ -140,7 +140,7 @@
           "prefix": "IDSN",
           "number": "542",
           "title": "Introduction to Machine Intelligence",
-          "enrolled": 10,
+          "enrolled": 9,
           "capacity": 20,
           "credits": 4
         },
@@ -190,7 +190,7 @@
           "prefix": "IDSN",
           "number": "546",
           "title": "Integrative Studio",
-          "enrolled": 32,
+          "enrolled": 31,
           "capacity": 32,
           "credits": 2
         },
@@ -200,7 +200,7 @@
           "prefix": "IDSN",
           "number": "551",
           "title": "Design Strategy for Innovation",
-          "enrolled": 26,
+          "enrolled": 25,
           "capacity": 35,
           "credits": 4
         },
@@ -210,7 +210,7 @@
           "prefix": "IDSN",
           "number": "560",
           "title": "Narratives and Interactive Storytelling",
-          "enrolled": 33,
+          "enrolled": 32,
           "capacity": 36,
           "credits": 4
         },
@@ -400,7 +400,7 @@
           "prefix": "ACAD",
           "number": "176",
           "title": "Rapid Visualization",
-          "enrolled": 19,
+          "enrolled": 18,
           "capacity": 32,
           "credits": 4
         },
@@ -430,7 +430,7 @@
           "prefix": "ACAD",
           "number": "181",
           "title": "Disruptive Innovation",
-          "enrolled": 65,
+          "enrolled": 62,
           "capacity": 76,
           "credits": 4
         },
@@ -570,7 +570,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 113,
+          "enrolled": 112,
           "capacity": 160,
           "credits": 4
         },
@@ -580,7 +580,7 @@
           "prefix": "ACAD",
           "number": "324",
           "title": "The Practice of Design: Ideation to Innovation",
-          "enrolled": 17,
+          "enrolled": 16,
           "capacity": 32,
           "credits": 4
         },
@@ -610,7 +610,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 25,
+          "enrolled": 26,
           "capacity": 40,
           "credits": 2
         },
@@ -686,33 +686,33 @@
         }
       ],
       "totals": {
-        "enrollment": 1538,
+        "enrollment": 1531,
         "capacity": 2415,
-        "available": 877,
+        "available": 884,
         "sections": 68,
-        "sch": 5133,
+        "sch": 5101,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1538,
+        "enrollment": 1531,
         "capacity": 2415,
-        "available": 877,
+        "available": 884,
         "sections": 68,
-        "sch": 5133,
+        "sch": 5101,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "excluded": [],
       "mismatches": [],
-      "snapshot": "12/8/2026, 5:56:37 AM PST",
+      "snapshot": "12/9/2026, 6:25:59 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "f1711b52fbf94247e29536eac6878cc14363f40c",
-      "snapshotAt": "2026-12-08T13:56:37.000Z",
-      "importedAt": "2026-12-09T02:49:49.536Z",
+      "commit": "956f3d1876fc798cbc3fa2a6a1851875a1b7bbbb",
+      "snapshotAt": "2026-12-09T14:25:59.000Z",
+      "importedAt": "2026-12-09T14:26:31.626Z",
       "error": null
     },
     "fall": {
@@ -1584,7 +1584,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "16234ba08d1c127bd0f17e8a1d6b8bb3350750ca",
       "snapshotAt": "2026-11-20T18:16:00.000Z",
-      "importedAt": "2026-12-09T02:49:49.598Z",
+      "importedAt": "2026-12-09T14:26:31.817Z",
       "error": null
     }
   },

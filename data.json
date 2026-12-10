@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T07:02:04.822Z",
+  "generatedAt": "2026-12-10T14:29:07.412Z",
   "terms": {
     "spring": {
       "rows": [
@@ -40,7 +40,7 @@
           "prefix": "IDSN",
           "number": "521",
           "title": "Designing Brand Identity for Startups",
-          "enrolled": 17,
+          "enrolled": 18,
           "capacity": 24,
           "credits": 2
         },
@@ -50,7 +50,7 @@
           "prefix": "IDSN",
           "number": "522",
           "title": "Inclusive Design and Design Allyship",
-          "enrolled": 21,
+          "enrolled": 22,
           "capacity": 30,
           "credits": 2
         },
@@ -90,7 +90,7 @@
           "prefix": "IDSN",
           "number": "528",
           "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
-          "enrolled": 18,
+          "enrolled": 19,
           "capacity": 25,
           "credits": 2
         },
@@ -120,7 +120,7 @@
           "prefix": "IDSN",
           "number": "536",
           "title": "Designing Networked Objects: From IoT to Smart Environments",
-          "enrolled": 16,
+          "enrolled": 17,
           "capacity": 32,
           "credits": 4
         },
@@ -170,7 +170,7 @@
           "prefix": "IDSN",
           "number": "545",
           "title": "Integrative Project",
-          "enrolled": 24,
+          "enrolled": 25,
           "capacity": 32,
           "credits": 3
         },
@@ -210,7 +210,7 @@
           "prefix": "IDSN",
           "number": "560",
           "title": "Narratives and Interactive Storytelling",
-          "enrolled": 32,
+          "enrolled": 31,
           "capacity": 36,
           "credits": 4
         },
@@ -425,6 +425,16 @@
           "credits": 2
         },
         {
+          "id": "20271:10208",
+          "section": "10208",
+          "prefix": "ACAD",
+          "number": "181",
+          "title": "Disruptive Innovation",
+          "enrolled": 0,
+          "capacity": 76,
+          "credits": 4
+        },
+        {
           "id": "20271:10209",
           "section": "10209",
           "prefix": "ACAD",
@@ -550,7 +560,7 @@
           "prefix": "ACAD",
           "number": "288",
           "title": "Constructing Digital Worlds",
-          "enrolled": 21,
+          "enrolled": 20,
           "capacity": 32,
           "credits": 4
         },
@@ -610,7 +620,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 26,
+          "enrolled": 27,
           "capacity": 40,
           "credits": 2
         },
@@ -686,33 +696,33 @@
         }
       ],
       "totals": {
-        "enrollment": 1531,
-        "capacity": 2415,
-        "available": 884,
-        "sections": 68,
-        "sch": 5101,
+        "enrollment": 1535,
+        "capacity": 2491,
+        "available": 956,
+        "sections": 69,
+        "sch": 5108,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1531,
-        "capacity": 2415,
-        "available": 884,
-        "sections": 68,
-        "sch": 5101,
+        "enrollment": 1535,
+        "capacity": 2491,
+        "available": 956,
+        "sections": 69,
+        "sch": 5108,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "excluded": [],
       "mismatches": [],
-      "snapshot": "12/9/2026, 6:25:59 AM PST",
+      "snapshot": "12/10/2026, 6:28:03 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "956f3d1876fc798cbc3fa2a6a1851875a1b7bbbb",
-      "snapshotAt": "2026-12-09T14:25:59.000Z",
-      "importedAt": "2026-12-10T07:02:04.739Z",
+      "commit": "a837c1ba23e9c7970a2499990cde06b44171990a",
+      "snapshotAt": "2026-12-10T14:28:03.000Z",
+      "importedAt": "2026-12-10T14:29:07.125Z",
       "error": null
     },
     "fall": {
@@ -1584,7 +1594,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "16234ba08d1c127bd0f17e8a1d6b8bb3350750ca",
       "snapshotAt": "2026-11-20T18:16:00.000Z",
-      "importedAt": "2026-12-10T07:02:04.821Z",
+      "importedAt": "2026-12-10T14:29:07.412Z",
       "error": null
     }
   },

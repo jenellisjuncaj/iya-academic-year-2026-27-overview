@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T14:29:07.412Z",
+  "generatedAt": "2026-12-11T00:27:26.588Z",
   "terms": {
     "spring": {
       "rows": [
@@ -430,17 +430,7 @@
           "prefix": "ACAD",
           "number": "181",
           "title": "Disruptive Innovation",
-          "enrolled": 0,
-          "capacity": 76,
-          "credits": 4
-        },
-        {
-          "id": "20271:10209",
-          "section": "10209",
-          "prefix": "ACAD",
-          "number": "181",
-          "title": "Disruptive Innovation",
-          "enrolled": 62,
+          "enrolled": 5,
           "capacity": 76,
           "credits": 4
         },
@@ -580,7 +570,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 112,
+          "enrolled": 113,
           "capacity": 160,
           "credits": 4
         },
@@ -696,33 +686,33 @@
         }
       ],
       "totals": {
-        "enrollment": 1535,
-        "capacity": 2491,
-        "available": 956,
-        "sections": 69,
-        "sch": 5108,
+        "enrollment": 1479,
+        "capacity": 2415,
+        "available": 936,
+        "sections": 68,
+        "sch": 4884,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1535,
-        "capacity": 2491,
-        "available": 956,
-        "sections": 69,
-        "sch": 5108,
+        "enrollment": 1479,
+        "capacity": 2415,
+        "available": 936,
+        "sections": 68,
+        "sch": 4884,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "excluded": [],
       "mismatches": [],
-      "snapshot": "12/10/2026, 6:28:03 AM PST",
+      "snapshot": "12/10/2026, 9:49:15 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "a837c1ba23e9c7970a2499990cde06b44171990a",
-      "snapshotAt": "2026-12-10T14:28:03.000Z",
-      "importedAt": "2026-12-10T14:29:07.125Z",
+      "commit": "51e8e673d4d2b5db42b4f70367116b50cbdc3874",
+      "snapshotAt": "2026-12-10T17:49:15.000Z",
+      "importedAt": "2026-12-11T00:27:26.564Z",
       "error": null
     },
     "fall": {
@@ -1592,9 +1582,9 @@
       "code": 20263,
       "repo": "jenellisjuncaj/iya-enrollment-dashboard",
       "url": "https://iyafallenrollment.netlify.app/",
-      "commit": "16234ba08d1c127bd0f17e8a1d6b8bb3350750ca",
+      "commit": "e5169c80f66fdf2672bf48f793ba24b98c70e62c",
       "snapshotAt": "2026-11-20T18:16:00.000Z",
-      "importedAt": "2026-12-10T14:29:07.412Z",
+      "importedAt": "2026-12-11T00:27:26.588Z",
       "error": null
     }
   },

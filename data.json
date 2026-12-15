@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T15:35:05.279Z",
+  "generatedAt": "2026-12-15T21:56:49.710Z",
   "terms": {
     "fall": {
       "rows": [
@@ -861,9 +861,8 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "25676d34569106b407298516ceb613e4b58a7f4b",
       "snapshotAt": "2026-12-14T15:00:00.000Z",
-      "importedAt": "2026-12-15T02:21:35.452Z",
-      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
-      "attemptedAt": "2026-12-15T15:35:05.278Z"
+      "importedAt": "2026-12-15T21:56:49.617Z",
+      "error": null
     },
     "spring": {
       "rows": [
@@ -1333,7 +1332,7 @@
           "prefix": "ACAD",
           "number": "207",
           "title": "Narrative Technology and the Human Experience",
-          "enrolled": 23,
+          "enrolled": 22,
           "capacity": 32,
           "credits": 4
         },
@@ -1343,7 +1342,7 @@
           "prefix": "ACAD",
           "number": "230",
           "title": "Introduction to Interactive Physical Computing",
-          "enrolled": 32,
+          "enrolled": 30,
           "capacity": 32,
           "credits": 4
         },
@@ -1433,7 +1432,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 116,
+          "enrolled": 118,
           "capacity": 160,
           "credits": 4
         },
@@ -1443,7 +1442,7 @@
           "prefix": "ACAD",
           "number": "324",
           "title": "The Practice of Design: Ideation to Innovation",
-          "enrolled": 18,
+          "enrolled": 19,
           "capacity": 32,
           "credits": 4
         },
@@ -1453,7 +1452,7 @@
           "prefix": "ACAD",
           "number": "325",
           "title": "Human Technology Interaction and the User Experience",
-          "enrolled": 15,
+          "enrolled": 14,
           "capacity": 32,
           "credits": 4
         },
@@ -1513,7 +1512,7 @@
           "prefix": "ACAD",
           "number": "432",
           "title": "Collaborative Prototyping in Health Innovation",
-          "enrolled": 21,
+          "enrolled": 22,
           "capacity": 24,
           "credits": 4
         },
@@ -1581,20 +1580,16 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/14/2026, 7:00:35 AM PST",
+      "snapshot": "12/15/2026, 7:34:44 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "012ba202ede47a3caeeab3eeab088e68a7a1c587",
-      "snapshotAt": "2026-12-14T15:00:35.000Z",
-      "importedAt": "2026-12-15T02:21:35.517Z",
-      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
-      "attemptedAt": "2026-12-15T15:35:05.279Z"
+      "commit": "6bf42609648542e99707479ceb9fdaf0ad7cc97c",
+      "snapshotAt": "2026-12-15T15:34:44.000Z",
+      "importedAt": "2026-12-15T21:56:49.710Z",
+      "error": null
     }
   },
-  "errors": [
-    "fall: HTTP 403",
-    "spring: HTTP 403"
-  ]
+  "errors": []
 }

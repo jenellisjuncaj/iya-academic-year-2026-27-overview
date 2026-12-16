@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T09:54:52.932Z",
+  "generatedAt": "2026-12-16T15:18:00.588Z",
   "terms": {
     "fall": {
       "rows": [
@@ -854,14 +854,14 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "December 14, 2026 - 7:00 AM PT (PST) ACAD + IDSN + PRIN update",
+      "snapshot": "December 16, 2026 - 7:17 AM PT (PST) ACAD + IDSN + PRIN update",
       "label": "Fall 2026",
       "code": 20263,
       "repo": "jenellisjuncaj/iya-enrollment-dashboard",
       "url": "https://iyafallenrollment.netlify.app/",
-      "commit": "25676d34569106b407298516ceb613e4b58a7f4b",
-      "snapshotAt": "2026-12-14T15:00:00.000Z",
-      "importedAt": "2026-12-16T09:54:52.824Z",
+      "commit": "c348c5885976692ef62efa45733fd67039bc4974",
+      "snapshotAt": "2026-12-16T15:17:00.000Z",
+      "importedAt": "2026-12-16T15:18:00.555Z",
       "error": null
     },
     "spring": {
@@ -1062,7 +1062,7 @@
           "prefix": "IDSN",
           "number": "551",
           "title": "Design Strategy for Innovation",
-          "enrolled": 23,
+          "enrolled": 24,
           "capacity": 35,
           "credits": 4
         },
@@ -1182,7 +1182,7 @@
           "prefix": "IDSN",
           "number": "598",
           "title": "Future Fashion - Sustainable Systems and Strategies",
-          "enrolled": 7,
+          "enrolled": 8,
           "capacity": 25,
           "credits": 4
         },
@@ -1192,7 +1192,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 31,
+          "enrolled": 30,
           "capacity": 32,
           "credits": 2
         },
@@ -1242,7 +1242,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 1,
+          "enrolled": 2,
           "capacity": 9,
           "credits": 2
         },
@@ -1252,7 +1252,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 0,
+          "enrolled": 1,
           "capacity": 9,
           "credits": 2
         },
@@ -1312,7 +1312,7 @@
           "prefix": "ACAD",
           "number": "186",
           "title": "Digital Toolbox: Computational Visual Design",
-          "enrolled": 10,
+          "enrolled": 11,
           "capacity": 32,
           "credits": 2
         },
@@ -1322,7 +1322,7 @@
           "prefix": "ACAD",
           "number": "188",
           "title": "Modeling Products with Solidworks",
-          "enrolled": 19,
+          "enrolled": 20,
           "capacity": 32,
           "credits": 2
         },
@@ -1342,7 +1342,7 @@
           "prefix": "ACAD",
           "number": "230",
           "title": "Introduction to Interactive Physical Computing",
-          "enrolled": 30,
+          "enrolled": 32,
           "capacity": 32,
           "credits": 4
         },
@@ -1352,7 +1352,7 @@
           "prefix": "ACAD",
           "number": "245",
           "title": "Fundamentals of Product Design",
-          "enrolled": 32,
+          "enrolled": 31,
           "capacity": 32,
           "credits": 4
         },
@@ -1372,7 +1372,7 @@
           "prefix": "ACAD",
           "number": "260",
           "title": "Introduction to Healthcare Innovation",
-          "enrolled": 29,
+          "enrolled": 27,
           "capacity": 32,
           "credits": 4
         },
@@ -1412,7 +1412,7 @@
           "prefix": "ACAD",
           "number": "288",
           "title": "Constructing Digital Worlds",
-          "enrolled": 20,
+          "enrolled": 19,
           "capacity": 32,
           "credits": 4
         },
@@ -1442,7 +1442,7 @@
           "prefix": "ACAD",
           "number": "324",
           "title": "The Practice of Design: Ideation to Innovation",
-          "enrolled": 19,
+          "enrolled": 20,
           "capacity": 32,
           "credits": 4
         },
@@ -1472,7 +1472,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 28,
+          "enrolled": 29,
           "capacity": 40,
           "credits": 2
         },
@@ -1548,20 +1548,20 @@
         }
       ],
       "totals": {
-        "enrollment": 1479,
+        "enrollment": 1484,
         "capacity": 2356,
-        "available": 877,
+        "available": 872,
         "sections": 68,
-        "sch": 4908,
+        "sch": 4920,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1479,
+        "enrollment": 1484,
         "capacity": 2356,
-        "available": 877,
+        "available": 872,
         "sections": 68,
-        "sch": 4908,
+        "sch": 4920,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
@@ -1580,14 +1580,14 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/15/2026, 7:34:44 AM PST",
+      "snapshot": "12/16/2026, 7:14:44 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "c2ea0bfe17a24c91e01893327219cceedacb1f1a",
-      "snapshotAt": "2026-12-15T15:34:44.000Z",
-      "importedAt": "2026-12-16T09:54:52.932Z",
+      "commit": "34139d9fdce59d02e399ee021ed1420401ea963d",
+      "snapshotAt": "2026-12-16T15:14:44.000Z",
+      "importedAt": "2026-12-16T15:18:00.588Z",
       "error": null
     }
   },

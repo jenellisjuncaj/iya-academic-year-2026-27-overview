@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:55:27.889Z",
+  "generatedAt": "2026-12-17T17:32:48.498Z",
   "terms": {
     "spring": {
       "rows": [
@@ -20,7 +20,7 @@
           "prefix": "IDSN",
           "number": "515",
           "title": "Professional Practices Residential",
-          "enrolled": 31,
+          "enrolled": 33,
           "capacity": 39,
           "credits": 2
         },
@@ -40,7 +40,7 @@
           "prefix": "IDSN",
           "number": "521",
           "title": "Designing Brand Identity for Startups",
-          "enrolled": 18,
+          "enrolled": 19,
           "capacity": 24,
           "credits": 2
         },
@@ -50,7 +50,7 @@
           "prefix": "IDSN",
           "number": "522",
           "title": "Inclusive Design and Design Allyship",
-          "enrolled": 22,
+          "enrolled": 21,
           "capacity": 30,
           "credits": 2
         },
@@ -60,7 +60,7 @@
           "prefix": "IDSN",
           "number": "523",
           "title": "Product Design for User Experience",
-          "enrolled": 15,
+          "enrolled": 16,
           "capacity": 25,
           "credits": 4
         },
@@ -70,8 +70,8 @@
           "prefix": "IDSN",
           "number": "523",
           "title": "Product Design for User Experience",
-          "enrolled": 37,
-          "capacity": 40,
+          "enrolled": 40,
+          "capacity": 42,
           "credits": 4
         },
         {
@@ -80,7 +80,7 @@
           "prefix": "IDSN",
           "number": "524",
           "title": "Physical Product Design",
-          "enrolled": 13,
+          "enrolled": 12,
           "capacity": 40,
           "credits": 4
         },
@@ -140,7 +140,7 @@
           "prefix": "IDSN",
           "number": "542",
           "title": "Introduction to Machine Intelligence",
-          "enrolled": 8,
+          "enrolled": 9,
           "capacity": 20,
           "credits": 4
         },
@@ -180,7 +180,7 @@
           "prefix": "IDSN",
           "number": "546",
           "title": "Integrative Studio",
-          "enrolled": 16,
+          "enrolled": 17,
           "capacity": 29,
           "credits": 2
         },
@@ -260,7 +260,7 @@
           "prefix": "IDSN",
           "number": "585",
           "title": "Capstone",
-          "enrolled": 1,
+          "enrolled": 2,
           "capacity": 25,
           "credits": 4
         },
@@ -320,7 +320,7 @@
           "prefix": "IDSN",
           "number": "598",
           "title": "Future Fashion - Sustainable Systems and Strategies",
-          "enrolled": 8,
+          "enrolled": 7,
           "capacity": 25,
           "credits": 4
         },
@@ -360,7 +360,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 24,
+          "enrolled": 25,
           "capacity": 28,
           "credits": 2
         },
@@ -390,7 +390,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 1,
+          "enrolled": 3,
           "capacity": 9,
           "credits": 2
         },
@@ -410,7 +410,7 @@
           "prefix": "ACAD",
           "number": "176",
           "title": "Rapid Visualization",
-          "enrolled": 17,
+          "enrolled": 18,
           "capacity": 32,
           "credits": 4
         },
@@ -460,7 +460,7 @@
           "prefix": "ACAD",
           "number": "188",
           "title": "Modeling Products with Solidworks",
-          "enrolled": 20,
+          "enrolled": 21,
           "capacity": 32,
           "credits": 2
         },
@@ -510,7 +510,7 @@
           "prefix": "ACAD",
           "number": "260",
           "title": "Introduction to Healthcare Innovation",
-          "enrolled": 27,
+          "enrolled": 26,
           "capacity": 32,
           "credits": 4
         },
@@ -560,7 +560,7 @@
           "prefix": "ACAD",
           "number": "307",
           "title": "Punk, Counterculture, and the Do-It-Yourself (DIY) Ethos",
-          "enrolled": 28,
+          "enrolled": 27,
           "capacity": 93,
           "credits": 4
         },
@@ -580,7 +580,7 @@
           "prefix": "ACAD",
           "number": "324",
           "title": "The Practice of Design: Ideation to Innovation",
-          "enrolled": 20,
+          "enrolled": 19,
           "capacity": 32,
           "credits": 4
         },
@@ -610,7 +610,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 29,
+          "enrolled": 30,
           "capacity": 40,
           "credits": 2
         },
@@ -670,7 +670,7 @@
           "prefix": "ACAD",
           "number": "475B",
           "title": "The Garage Experience",
-          "enrolled": 49,
+          "enrolled": 50,
           "capacity": 54,
           "credits": 4
         },
@@ -686,20 +686,20 @@
         }
       ],
       "totals": {
-        "enrollment": 1484,
-        "capacity": 2356,
-        "available": 872,
+        "enrollment": 1495,
+        "capacity": 2358,
+        "available": 863,
         "sections": 68,
-        "sch": 4920,
+        "sch": 4948,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1484,
-        "capacity": 2356,
-        "available": 872,
+        "enrollment": 1495,
+        "capacity": 2358,
+        "available": 863,
         "sections": 68,
-        "sch": 4920,
+        "sch": 4948,
         "omittedSections": 5,
         "omittedEnrollment": 4
       },
@@ -718,14 +718,14 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/16/2026, 7:14:44 AM PST",
+      "snapshot": "12/17/2026, 9:28:26 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "674af19b284af2ba971c286fe51bbf6dd69a8b69",
-      "snapshotAt": "2026-12-16T15:14:44.000Z",
-      "importedAt": "2026-12-17T15:55:27.883Z",
+      "commit": "0c97193ab48fcd8dbd68e920e7a84baeb77ee032",
+      "snapshotAt": "2026-12-17T17:28:26.000Z",
+      "importedAt": "2026-12-17T17:32:48.389Z",
       "error": null
     },
     "fall": {
@@ -1587,7 +1587,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-17T15:55:27.889Z",
+      "importedAt": "2026-12-17T17:32:48.498Z",
       "error": null
     }
   },

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T06:52:50.066Z",
+  "generatedAt": "2026-12-18T12:39:54.767Z",
   "terms": {
     "spring": {
       "rows": [
@@ -50,7 +50,7 @@
           "prefix": "IDSN",
           "number": "522",
           "title": "Inclusive Design and Design Allyship",
-          "enrolled": 21,
+          "enrolled": 22,
           "capacity": 30,
           "credits": 2
         },
@@ -70,7 +70,7 @@
           "prefix": "IDSN",
           "number": "523",
           "title": "Product Design for User Experience",
-          "enrolled": 40,
+          "enrolled": 39,
           "capacity": 42,
           "credits": 4
         },
@@ -170,7 +170,7 @@
           "prefix": "IDSN",
           "number": "545",
           "title": "Integrative Project",
-          "enrolled": 24,
+          "enrolled": 23,
           "capacity": 32,
           "credits": 3
         },
@@ -180,7 +180,7 @@
           "prefix": "IDSN",
           "number": "546",
           "title": "Integrative Studio",
-          "enrolled": 17,
+          "enrolled": 18,
           "capacity": 29,
           "credits": 2
         },
@@ -210,7 +210,7 @@
           "prefix": "IDSN",
           "number": "560",
           "title": "Narratives and Interactive Storytelling",
-          "enrolled": 32,
+          "enrolled": 33,
           "capacity": 36,
           "credits": 4
         },
@@ -320,7 +320,7 @@
           "prefix": "IDSN",
           "number": "598",
           "title": "Future Fashion - Sustainable Systems and Strategies",
-          "enrolled": 7,
+          "enrolled": 8,
           "capacity": 25,
           "credits": 4
         },
@@ -330,7 +330,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 30,
+          "enrolled": 29,
           "capacity": 32,
           "credits": 2
         },
@@ -390,7 +390,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 3,
+          "enrolled": 4,
           "capacity": 9,
           "credits": 2
         },
@@ -430,7 +430,7 @@
           "prefix": "ACAD",
           "number": "181",
           "title": "Disruptive Innovation",
-          "enrolled": 9,
+          "enrolled": 10,
           "capacity": 76,
           "credits": 4
         },
@@ -450,7 +450,7 @@
           "prefix": "ACAD",
           "number": "186",
           "title": "Digital Toolbox: Computational Visual Design",
-          "enrolled": 11,
+          "enrolled": 10,
           "capacity": 32,
           "credits": 2
         },
@@ -540,7 +540,7 @@
           "prefix": "ACAD",
           "number": "281",
           "title": "Constructing Experiences",
-          "enrolled": 36,
+          "enrolled": 37,
           "capacity": 64,
           "credits": 4
         },
@@ -610,7 +610,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 30,
+          "enrolled": 31,
           "capacity": 40,
           "credits": 2
         },
@@ -620,7 +620,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 13,
+          "enrolled": 12,
           "capacity": 25,
           "credits": 2
         },
@@ -683,24 +683,34 @@
           "enrolled": 1,
           "capacity": 1,
           "credits": null
+        },
+        {
+          "id": "20271:10291",
+          "section": "10291",
+          "prefix": "ACAD",
+          "number": "490",
+          "title": "Directed Research",
+          "enrolled": 0,
+          "capacity": 1,
+          "credits": null
         }
       ],
       "totals": {
-        "enrollment": 1495,
-        "capacity": 2358,
-        "available": 863,
-        "sections": 68,
-        "sch": 4948,
-        "omittedSections": 5,
+        "enrollment": 1498,
+        "capacity": 2359,
+        "available": 861,
+        "sections": 69,
+        "sch": 4959,
+        "omittedSections": 6,
         "omittedEnrollment": 4
       },
       "reference": {
-        "enrollment": 1495,
-        "capacity": 2358,
-        "available": 863,
-        "sections": 68,
-        "sch": 4948,
-        "omittedSections": 5,
+        "enrollment": 1498,
+        "capacity": 2359,
+        "available": 861,
+        "sections": 69,
+        "sch": 4959,
+        "omittedSections": 6,
         "omittedEnrollment": 4
       },
       "excluded": [
@@ -718,14 +728,14 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/17/2026, 9:28:26 AM PST",
+      "snapshot": "12/18/2026, 4:33:13 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "0c97193ab48fcd8dbd68e920e7a84baeb77ee032",
-      "snapshotAt": "2026-12-17T17:28:26.000Z",
-      "importedAt": "2026-12-18T06:52:50.059Z",
+      "commit": "20183627bcc9a484090ad5bc13a3b1b80774d948",
+      "snapshotAt": "2026-12-18T12:33:13.000Z",
+      "importedAt": "2026-12-18T12:39:54.721Z",
       "error": null
     },
     "fall": {
@@ -1587,7 +1597,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-18T06:52:50.066Z",
+      "importedAt": "2026-12-18T12:39:54.767Z",
       "error": null
     }
   },

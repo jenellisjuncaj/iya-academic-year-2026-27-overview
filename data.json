@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:40:26.380Z",
+  "generatedAt": "2026-12-18T00:51:33.015Z",
   "terms": {
     "spring": {
       "rows": [
@@ -726,7 +726,8 @@
       "commit": "0c97193ab48fcd8dbd68e920e7a84baeb77ee032",
       "snapshotAt": "2026-12-17T17:28:26.000Z",
       "importedAt": "2026-12-17T20:40:26.323Z",
-      "error": null
+      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
+      "attemptedAt": "2026-12-18T00:51:33.006Z"
     },
     "fall": {
       "rows": [
@@ -1588,8 +1589,12 @@
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
       "importedAt": "2026-12-17T20:40:26.380Z",
-      "error": null
+      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
+      "attemptedAt": "2026-12-18T00:51:33.015Z"
     }
   },
-  "errors": []
+  "errors": [
+    "spring: HTTP 403",
+    "fall: HTTP 403"
+  ]
 }

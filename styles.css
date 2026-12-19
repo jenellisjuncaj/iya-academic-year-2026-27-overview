@@ -1373,3 +1373,35 @@
 #courseTable tbody td.semester-spring[colspan='2'] { text-align: center; vertical-align: middle; }
 
 #courseTable .annual.annual-sections{border-left:1px solid #cfc2a1}#courseTable th.annual-sections{min-width:90px}
+
+.topic-details{margin-top:9px;font-size:.88rem;font-weight:400;line-height:1.5}.topic-details summary{cursor:pointer;color:#294d69;font-weight:600}.topic-term{margin-top:12px}.topic-section{margin-top:6px;padding:8px 10px;border-left:3px solid #b9ceda;background:#f3f7f9}.topic-section span{color:#465e6b}@media print{.topic-details{font-size:8pt}.topic-section{break-inside:avoid}}
+
+/* PDF reports include all visible topic rows and each semester's separate sections. */
+@media print {
+ .wrap{width:100%;max-width:none;margin:0}
+ .quick-nav,.skip-link,.course-tools,.collapse-control{display:none!important}
+ .table-wrap,.panel{overflow:visible!important;box-shadow:none}
+ #courseTable{width:100%;min-width:0;table-layout:fixed;font-size:8pt}
+ #courseTable th,#courseTable td{padding:6px 4px;vertical-align:top;overflow-wrap:anywhere}
+ #courseTable .course-title{min-width:0;max-width:none;width:auto}
+ #courseTable th:nth-child(1),#courseTable td:nth-child(1){width:7%}
+ #courseTable thead tr:last-child th:nth-child(2),#courseTable td:nth-child(2){width:10%}
+ #courseTable thead tr:last-child th:nth-child(3),#courseTable td:nth-child(3){width:35%}
+ #courseTable th.annual-sections{min-width:0}
+ #courseTable td.num{white-space:normal}
+ #courseTable thead{display:table-header-group}
+ #courseTable tr{break-inside:avoid;page-break-inside:avoid}
+ .topic-details{font-size:8pt;line-height:1.35;margin-top:7px}
+ .topic-details>summary{list-style:none;cursor:default;color:#294d69}
+ .topic-details>summary::-webkit-details-marker{display:none}
+ .topic-term{margin-top:8px}
+ .topic-section{margin-top:4px;padding:5px 6px;background:#f3f7f9;break-inside:avoid}
+ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+@media print {
+ #courseTable{table-layout:auto!important}
+ #courseTable th,#courseTable td{width:auto!important;letter-spacing:normal!important;word-break:normal;overflow-wrap:normal}
+ #courseTable .course-title{min-width:200px!important;width:35%!important}
+ #courseTable .topic-section{overflow-wrap:break-word}
+}

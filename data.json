@@ -1,7 +1,1033 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:09:28.896Z",
+  "generatedAt": "2026-12-19T11:32:20.069Z",
   "terms": {
+    "fall": {
+      "rows": [
+        {
+          "id": "20263:10200",
+          "section": "10200",
+          "prefix": "ACAD",
+          "number": "174",
+          "title": "Innovators Forum",
+          "enrolled": 75,
+          "capacity": 75,
+          "note": "",
+          "instructor": "Stephen Child, Thomas Dadourian",
+          "credits": 2
+        },
+        {
+          "id": "20263:10203",
+          "section": "10203",
+          "prefix": "ACAD",
+          "number": "176",
+          "title": "Rapid Visualization",
+          "enrolled": 19,
+          "capacity": 19,
+          "note": "",
+          "instructor": "Aaron Siegel",
+          "credits": 4
+        },
+        {
+          "id": "20263:10201",
+          "section": "10201",
+          "prefix": "ACAD",
+          "number": "176",
+          "title": "Rapid Visualization",
+          "enrolled": 32,
+          "capacity": 32,
+          "note": "",
+          "instructor": "Stephen Child",
+          "credits": 4
+        },
+        {
+          "id": "20263:10202",
+          "section": "10202",
+          "prefix": "ACAD",
+          "number": "176",
+          "title": "Rapid Visualization",
+          "enrolled": 32,
+          "capacity": 32,
+          "note": "",
+          "instructor": "Kia McCormick",
+          "credits": 4
+        },
+        {
+          "id": "20263:10204",
+          "section": "10204",
+          "prefix": "ACAD",
+          "number": "177",
+          "title": "Digital Toolbox: Design",
+          "enrolled": 16,
+          "capacity": 32,
+          "note": "",
+          "instructor": "Olamiposi Somoye",
+          "credits": 2
+        },
+        {
+          "id": "20263:10211",
+          "section": "10211",
+          "prefix": "ACAD",
+          "number": "182",
+          "title": "Disruptive Validation",
+          "enrolled": 12,
+          "capacity": 32,
+          "note": "",
+          "instructor": "Chris Swain",
+          "credits": 4
+        },
+        {
+          "id": "20263:10210",
+          "section": "10210",
+          "prefix": "ACAD",
+          "number": "183",
+          "title": "Product Management for Challenge-Based Innovation",
+          "enrolled": 76,
+          "capacity": 76,
+          "note": "",
+          "instructor": "Michael Kanazawa",
+          "credits": 4
+        },
+        {
+          "id": "20263:10212",
+          "section": "10212",
+          "prefix": "ACAD",
+          "number": "185",
+          "title": "Analytics and Marketing for Challenge-Based Innovation",
+          "enrolled": 42,
+          "capacity": 80,
+          "note": "",
+          "instructor": "Chris Swain",
+          "credits": 4
+        },
+        {
+          "id": "20263:10215",
+          "section": "10215",
+          "prefix": "ACAD",
+          "number": "188",
+          "title": "Modeling Products with Solidworks",
+          "enrolled": 28,
+          "capacity": 32,
+          "note": "",
+          "instructor": "Kia McCormick",
+          "credits": 2
+        },
+        {
+          "id": "20263:10217",
+          "section": "10217",
+          "prefix": "ACAD",
+          "number": "189",
+          "title": "3D Tools for Product Design",
+          "enrolled": 14,
+          "capacity": 32,
+          "note": "",
+          "instructor": "Aaron Siegel",
+          "credits": 2
+        },
+        {
+          "id": "20263:10218",
+          "section": "10218",
+          "prefix": "ACAD",
+          "number": "190",
+          "title": "Making with Materials",
+          "enrolled": 26,
+          "capacity": 32,
+          "note": "",
+          "instructor": "Kia McCormick",
+          "credits": 2
+        },
+        {
+          "id": "20263:10219",
+          "section": "10219",
+          "prefix": "ACAD",
+          "number": "191",
+          "title": "Python for Machine Intelligence",
+          "enrolled": 30,
+          "capacity": 40,
+          "note": "",
+          "instructor": "John Bruneau",
+          "credits": 2
+        },
+        {
+          "id": "20263:10225",
+          "section": "10225",
+          "prefix": "ACAD",
+          "number": "217",
+          "title": "Extended Reality Design",
+          "enrolled": 15,
+          "capacity": 30,
+          "note": "",
+          "instructor": "Carsten Becker",
+          "credits": 4
+        },
+        {
+          "id": "20263:10227",
+          "section": "10227",
+          "prefix": "ACAD",
+          "number": "230",
+          "title": "Introduction to Interactive Physical Computing",
+          "enrolled": 30,
+          "capacity": 32,
+          "note": "",
+          "instructor": "John Bruneau",
+          "credits": 4
+        },
+        {
+          "id": "20263:10231",
+          "section": "10231",
+          "prefix": "ACAD",
+          "number": "245",
+          "title": "Fundamentals of Product Design",
+          "enrolled": 17,
+          "capacity": 35,
+          "note": "",
+          "instructor": "Safir Bellali",
+          "credits": 4
+        },
+        {
+          "id": "20263:10232",
+          "section": "10232",
+          "prefix": "ACAD",
+          "number": "245",
+          "title": "Fundamentals of Product Design",
+          "enrolled": 20,
+          "capacity": 35,
+          "note": "",
+          "instructor": "Grant Delgatty",
+          "credits": 4
+        },
+        {
+          "id": "20263:10238",
+          "section": "10238",
+          "prefix": "ACAD",
+          "number": "274",
+          "title": "Designing Interactive Data Systems",
+          "enrolled": 24,
+          "capacity": 40,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": 4
+        },
+        {
+          "id": "20263:10242",
+          "section": "10242",
+          "prefix": "ACAD",
+          "number": "276",
+          "title": "Dev II",
+          "enrolled": 18,
+          "capacity": 40,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": 4
+        },
+        {
+          "id": "20263:10253",
+          "section": "10253",
+          "prefix": "ACAD",
+          "number": "309g",
+          "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
+          "enrolled": 138,
+          "capacity": 140,
+          "note": "",
+          "instructor": "Doug Thomas",
+          "credits": 4
+        },
+        {
+          "id": "20263:10248",
+          "section": "10248",
+          "prefix": "ACAD",
+          "number": "324g",
+          "title": "The Practice of Design: Ideation to Innovation",
+          "enrolled": 44,
+          "capacity": 44,
+          "note": "",
+          "instructor": "Davina Wolter, Olamiposi Somoye",
+          "credits": 4
+        },
+        {
+          "id": "20263:10249",
+          "section": "10249",
+          "prefix": "ACAD",
+          "number": "324g",
+          "title": "The Practice of Design: Ideation to Innovation",
+          "enrolled": 35,
+          "capacity": 40,
+          "note": "",
+          "instructor": "Davina Wolter, Olamiposi Somoye",
+          "credits": 4
+        },
+        {
+          "id": "20263:10250",
+          "section": "10250",
+          "prefix": "ACAD",
+          "number": "325",
+          "title": "Human Technology Interaction and the User Experience",
+          "enrolled": 22,
+          "capacity": 40,
+          "note": "",
+          "instructor": "SeoYoon Sung",
+          "credits": 4
+        },
+        {
+          "id": "20263:10269",
+          "section": "10269",
+          "prefix": "ACAD",
+          "number": "376",
+          "title": "Industry Practicum I: Designing and Implementing Real-World Solutions",
+          "enrolled": 74,
+          "capacity": 77,
+          "note": "",
+          "instructor": "Yihyun Lim, Thomas Dadourian",
+          "credits": 4
+        },
+        {
+          "id": "20263:10256",
+          "section": "10256",
+          "prefix": "ACAD",
+          "number": "406",
+          "title": "Purpose-Driven Innovation Incubator",
+          "enrolled": 41,
+          "capacity": 45,
+          "note": "Hybrid - in-person; paired with section 10257 online",
+          "instructor": "Chris Swain",
+          "credits": 2
+        },
+        {
+          "id": "20263:10257",
+          "section": "10257",
+          "prefix": "ACAD",
+          "number": "406",
+          "title": "Purpose-Driven Innovation Incubator",
+          "enrolled": 7,
+          "capacity": 10,
+          "note": "Hybrid - online; paired with section 10256 in-person",
+          "instructor": "Chris Swain",
+          "credits": 2
+        },
+        {
+          "id": "20263:10259",
+          "section": "10259",
+          "prefix": "ACAD",
+          "number": "419",
+          "title": "Professional Internship",
+          "enrolled": 10,
+          "capacity": 10,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        },
+        {
+          "id": "20263:10280",
+          "section": "10280",
+          "prefix": "ACAD",
+          "number": "444",
+          "title": "Designing Products for Industry",
+          "enrolled": 36,
+          "capacity": 36,
+          "note": "",
+          "instructor": "Grant Delgatty",
+          "credits": 4
+        },
+        {
+          "id": "20263:10283",
+          "section": "10283",
+          "prefix": "ACAD",
+          "number": "450",
+          "title": "Industry and Impact Projects",
+          "enrolled": 15,
+          "capacity": 15,
+          "note": "",
+          "instructor": "Kia McCormick",
+          "credits": 2
+        },
+        {
+          "id": "20263:10286",
+          "section": "10286",
+          "prefix": "ACAD",
+          "number": "475A",
+          "title": "The Garage Experience",
+          "enrolled": 53,
+          "capacity": 53,
+          "note": "",
+          "instructor": "Matthew Manos",
+          "credits": 4
+        },
+        {
+          "id": "20263:10288",
+          "section": "10288",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Chris Swain",
+          "credits": null
+        },
+        {
+          "id": "20263:10289",
+          "section": "10289",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Grant Delgatty",
+          "credits": null
+        },
+        {
+          "id": "20263:10290",
+          "section": "10290",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Matthew Manos",
+          "credits": null
+        },
+        {
+          "id": "20263:10294",
+          "section": "10294",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Chris Swain",
+          "credits": 4
+        },
+        {
+          "id": "20263:10295",
+          "section": "10295",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Matthew Manos",
+          "credits": null
+        },
+        {
+          "id": "20263:10292",
+          "section": "10292",
+          "prefix": "ACAD",
+          "number": "499",
+          "title": "Special Topics",
+          "enrolled": 39,
+          "capacity": 40,
+          "note": "Understanding AI",
+          "instructor": "Doug Thomas",
+          "credits": 4
+        },
+        {
+          "id": "20263:34062",
+          "section": "34062",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 23,
+          "capacity": 30,
+          "note": "",
+          "instructor": "Stephen Child",
+          "credits": 2
+        },
+        {
+          "id": "20263:34063",
+          "section": "34063",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 33,
+          "capacity": 36,
+          "note": "",
+          "instructor": "Safir Bellali",
+          "credits": 2
+        },
+        {
+          "id": "20263:34199",
+          "section": "34199",
+          "prefix": "IDSN",
+          "number": "519",
+          "title": "Professional Internship",
+          "enrolled": 4,
+          "capacity": 10,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": 2
+        },
+        {
+          "id": "20263:34060",
+          "section": "34060",
+          "prefix": "IDSN",
+          "number": "521",
+          "title": "Designing Brand Identity for Startups",
+          "enrolled": 32,
+          "capacity": 35,
+          "note": "",
+          "instructor": "Sue-Tze Tan",
+          "credits": 2
+        },
+        {
+          "id": "20263:34076",
+          "section": "34076",
+          "prefix": "IDSN",
+          "number": "521",
+          "title": "Designing Brand Identity for Startups",
+          "enrolled": 32,
+          "capacity": 35,
+          "note": "",
+          "instructor": "Stephen Child",
+          "credits": 2
+        },
+        {
+          "id": "20263:34058",
+          "section": "34058",
+          "prefix": "IDSN",
+          "number": "523",
+          "title": "Product Design for User Experience",
+          "enrolled": 45,
+          "capacity": 45,
+          "note": "",
+          "instructor": "Yihyun Lim",
+          "credits": 4
+        },
+        {
+          "id": "20263:34079",
+          "section": "34079",
+          "prefix": "IDSN",
+          "number": "524",
+          "title": "Physical Product Design",
+          "enrolled": 33,
+          "capacity": 35,
+          "note": "",
+          "instructor": "Safir Bellali",
+          "credits": 4
+        },
+        {
+          "id": "20263:34091",
+          "section": "34091",
+          "prefix": "IDSN",
+          "number": "529",
+          "title": "Marketing Strategy for Startups",
+          "enrolled": 36,
+          "capacity": 40,
+          "note": "",
+          "instructor": "Tina Sharkey",
+          "credits": 3
+        },
+        {
+          "id": "20263:34155",
+          "section": "34155",
+          "prefix": "IDSN",
+          "number": "533",
+          "title": "iOS Application Design and Development",
+          "enrolled": 26,
+          "capacity": 26,
+          "note": "",
+          "instructor": "John Bruneau",
+          "credits": 4
+        },
+        {
+          "id": "20263:34070",
+          "section": "34070",
+          "prefix": "IDSN",
+          "number": "538",
+          "title": "Extended Reality Technologies",
+          "enrolled": 19,
+          "capacity": 32,
+          "note": "In person Thursdays, 6–7:50 p.m.; not hybrid.",
+          "instructor": "Carsten Becker",
+          "credits": 2
+        },
+        {
+          "id": "20263:34094",
+          "section": "34094",
+          "prefix": "IDSN",
+          "number": "538",
+          "title": "Extended Reality Technologies",
+          "enrolled": 13,
+          "capacity": 30,
+          "note": "Online Tuesdays, 4–5:50 p.m.; not hybrid.",
+          "instructor": "Carsten Becker",
+          "credits": 2
+        },
+        {
+          "id": "20263:34101",
+          "section": "34101",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 46,
+          "capacity": 55,
+          "note": "",
+          "instructor": "Aaron Siegel",
+          "credits": 4
+        },
+        {
+          "id": "20263:34080",
+          "section": "34080",
+          "prefix": "IDSN",
+          "number": "540",
+          "title": "Processes and Perspectives",
+          "enrolled": 36,
+          "capacity": 40,
+          "note": "",
+          "instructor": "Yihyun Lim",
+          "credits": 4
+        },
+        {
+          "id": "20263:34198",
+          "section": "34198",
+          "prefix": "IDSN",
+          "number": "542",
+          "title": "Introduction to Machine Intelligence",
+          "enrolled": 14,
+          "capacity": 26,
+          "note": "Hybrid; paired with section 34197",
+          "instructor": "Thanassis Rikakis",
+          "credits": 4
+        },
+        {
+          "id": "20263:34197",
+          "section": "34197",
+          "prefix": "IDSN",
+          "number": "542",
+          "title": "Introduction to Machine Intelligence",
+          "enrolled": 7,
+          "capacity": 30,
+          "note": "Hybrid; paired with section 34198",
+          "instructor": "Thanassis Rikakis",
+          "credits": 4
+        },
+        {
+          "id": "20263:34167",
+          "section": "34167",
+          "prefix": "IDSN",
+          "number": "577",
+          "title": "Finance for Entrepreneurs",
+          "enrolled": 19,
+          "capacity": 25,
+          "note": "Hybrid - online; paired with section 34147 in-person",
+          "instructor": "Eric Quick",
+          "credits": 3
+        },
+        {
+          "id": "20263:34147",
+          "section": "34147",
+          "prefix": "IDSN",
+          "number": "577",
+          "title": "Finance for Entrepreneurs",
+          "enrolled": 12,
+          "capacity": 25,
+          "note": "Hybrid - in-person; paired with section 34167 online",
+          "instructor": "Eric Quick",
+          "credits": 3
+        },
+        {
+          "id": "20263:34151",
+          "section": "34151",
+          "prefix": "IDSN",
+          "number": "579",
+          "title": "Social Media Incubator: Data-Driven Growth for Founders",
+          "enrolled": 42,
+          "capacity": 44,
+          "note": "",
+          "instructor": "Thomas Dadourian",
+          "credits": 2
+        },
+        {
+          "id": "20263:34150",
+          "section": "34150",
+          "prefix": "IDSN",
+          "number": "579",
+          "title": "Social Media Incubator: Data-Driven Growth for Founders",
+          "enrolled": 30,
+          "capacity": 35,
+          "note": "",
+          "instructor": "Thomas Dadourian",
+          "credits": 2
+        },
+        {
+          "id": "20263:34170",
+          "section": "34170",
+          "prefix": "IDSN",
+          "number": "581",
+          "title": "Introduction to the Global Fashion System",
+          "enrolled": 31,
+          "capacity": 32,
+          "note": "Hybrid - in-person; paired with section 34169 online",
+          "instructor": "Keanan Duffty",
+          "credits": 2
+        },
+        {
+          "id": "20263:34169",
+          "section": "34169",
+          "prefix": "IDSN",
+          "number": "581",
+          "title": "Introduction to the Global Fashion System",
+          "enrolled": 7,
+          "capacity": 20,
+          "note": "Hybrid - online; paired with section 34170 in-person",
+          "instructor": "Keanan Duffty",
+          "credits": 2
+        },
+        {
+          "id": "20263:34172",
+          "section": "34172",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 2,
+          "capacity": 2,
+          "note": "",
+          "instructor": "John Bruneau",
+          "credits": null
+        },
+        {
+          "id": "20263:34173",
+          "section": "34173",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Chris Swain",
+          "credits": null
+        },
+        {
+          "id": "20263:34174",
+          "section": "34174",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 2,
+          "capacity": 2,
+          "note": "",
+          "instructor": "Davina Wolter",
+          "credits": null
+        },
+        {
+          "id": "20263:34175",
+          "section": "34175",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 3,
+          "capacity": 3,
+          "note": "",
+          "instructor": "Yihyun Lim",
+          "credits": null
+        },
+        {
+          "id": "20263:34191",
+          "section": "34191",
+          "prefix": "IDSN",
+          "number": "597",
+          "title": "Industry Practicum in Fashion Innovation",
+          "enrolled": 39,
+          "capacity": 40,
+          "note": "Hybrid - in-person; paired with section 34192 online",
+          "instructor": "Keanan Duffty",
+          "credits": 4
+        },
+        {
+          "id": "20263:34192",
+          "section": "34192",
+          "prefix": "IDSN",
+          "number": "597",
+          "title": "Industry Practicum in Fashion Innovation",
+          "enrolled": 3,
+          "capacity": 20,
+          "note": "Hybrid - online; paired with section 34191 in-person",
+          "instructor": "Keanan Duffty",
+          "credits": 4
+        },
+        {
+          "id": "20263:34153",
+          "section": "34153",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 37,
+          "capacity": 50,
+          "note": "Hybrid - in-person; paired with section 34154 online",
+          "instructor": "Michael Kanazawa",
+          "credits": 4
+        },
+        {
+          "id": "20263:34154",
+          "section": "34154",
+          "prefix": "IDSN",
+          "number": "599",
+          "title": "Special Topics",
+          "enrolled": 12,
+          "capacity": 25,
+          "note": "Hybrid - online; paired with section 34153 in-person",
+          "instructor": "Michael Kanazawa",
+          "credits": 4
+        },
+        {
+          "id": "20263:34730",
+          "section": "34730",
+          "prefix": "PRIN",
+          "number": "520",
+          "title": "Creators Studio",
+          "enrolled": 15,
+          "capacity": 30,
+          "note": "",
+          "instructor": "Grant Delgatty",
+          "credits": 4
+        },
+        {
+          "id": "20263:34782",
+          "section": "34782",
+          "prefix": "PRIN",
+          "number": "550",
+          "title": "Industry and Impact Projects",
+          "enrolled": 31,
+          "capacity": 40,
+          "note": "Cross-listed with IDSN 547",
+          "instructor": "Matthew Manos",
+          "credits": 2
+        },
+        {
+          "id": "20263:34785",
+          "section": "34785",
+          "prefix": "PRIN",
+          "number": "550",
+          "title": "Industry and Impact Projects",
+          "enrolled": 22,
+          "capacity": 30,
+          "note": "Cross-listed with IDSN 547",
+          "instructor": "Yihyun Lim",
+          "credits": 2
+        },
+        {
+          "id": "20263:34176",
+          "section": "34176",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Aaron Siegel",
+          "credits": null
+        },
+        {
+          "id": "20263:10297",
+          "section": "10297",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        },
+        {
+          "id": "20263:10298",
+          "section": "10298",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 3,
+          "capacity": 3,
+          "note": "",
+          "instructor": "Adam Hughes",
+          "credits": null
+        },
+        {
+          "id": "20263:10299",
+          "section": "10299",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Grant Delgatty",
+          "credits": null
+        },
+        {
+          "id": "20263:10291",
+          "section": "10291",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Thanassis Rikakis",
+          "credits": null
+        },
+        {
+          "id": "20263:10255",
+          "section": "10255",
+          "prefix": "ACAD",
+          "number": "490x",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Yihyun Lim",
+          "credits": null
+        },
+        {
+          "id": "20263:34180",
+          "section": "34180",
+          "prefix": "IDSN",
+          "number": "518",
+          "title": "Innovation Practicum",
+          "enrolled": 5,
+          "capacity": 10,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        },
+        {
+          "id": "20263:34181",
+          "section": "34181",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Grant Delgatty",
+          "credits": null
+        },
+        {
+          "id": "20263:10258",
+          "section": "10258",
+          "prefix": "ACAD",
+          "number": "418",
+          "title": "Innovation Practicum",
+          "enrolled": 3,
+          "capacity": 3,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        },
+        {
+          "id": "20263:34099",
+          "section": "34099",
+          "prefix": "IDSN",
+          "number": "518",
+          "title": "Innovation Practicum",
+          "enrolled": 3,
+          "capacity": 20,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        },
+        {
+          "id": "20263:34097",
+          "section": "34097",
+          "prefix": "IDSN",
+          "number": "519",
+          "title": "Professional Internship",
+          "enrolled": 0,
+          "capacity": 10,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        },
+        {
+          "id": "20263:10262",
+          "section": "10262",
+          "prefix": "ACAD",
+          "number": "419",
+          "title": "Professional Internship",
+          "enrolled": 1,
+          "capacity": 1,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        },
+        {
+          "id": "20263:34096",
+          "section": "34096",
+          "prefix": "IDSN",
+          "number": "518",
+          "title": "Innovation Practicum",
+          "enrolled": 3,
+          "capacity": 20,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        },
+        {
+          "id": "20263:10263",
+          "section": "10263",
+          "prefix": "ACAD",
+          "number": "418",
+          "title": "Innovation Practicum",
+          "enrolled": 3,
+          "capacity": 3,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        },
+        {
+          "id": "20263:34095",
+          "section": "34095",
+          "prefix": "IDSN",
+          "number": "518",
+          "title": "Innovation Practicum",
+          "enrolled": 2,
+          "capacity": 3,
+          "note": "",
+          "instructor": "Patrick Dent",
+          "credits": null
+        }
+      ],
+      "totals": {
+        "enrollment": 1781,
+        "capacity": 2289,
+        "available": 508,
+        "sections": 82,
+        "sch": 5711,
+        "omittedSections": 24,
+        "omittedEnrollment": 51
+      },
+      "reference": {
+        "enrollment": 1781,
+        "capacity": 2289,
+        "available": 508,
+        "sections": 82,
+        "sch": 5711,
+        "omittedSections": 24,
+        "omittedEnrollment": 51
+      },
+      "excluded": [
+        {
+          "section": "34782",
+          "reason": "Source marks section excluded"
+        },
+        {
+          "section": "34785",
+          "reason": "Source marks section excluded"
+        }
+      ],
+      "mismatches": [],
+      "snapshot": "December 16, 2026 - 7:17 AM PT (PST) ACAD + IDSN + PRIN update",
+      "label": "Fall 2026",
+      "code": 20263,
+      "repo": "jenellisjuncaj/iya-enrollment-dashboard",
+      "url": "https://iyafallenrollment.netlify.app/",
+      "commit": "c348c5885976692ef62efa45733fd67039bc4974",
+      "snapshotAt": "2026-12-16T15:17:00.000Z",
+      "importedAt": "2026-12-19T11:32:20.058Z",
+      "error": null
+    },
     "spring": {
       "rows": [
         {
@@ -12,6 +1038,8 @@
           "title": "Professional Practices Residential",
           "enrolled": 40,
           "capacity": 40,
+          "note": "",
+          "instructor": "Grant Delgatty",
           "credits": 2
         },
         {
@@ -22,6 +1050,8 @@
           "title": "Professional Practices Residential",
           "enrolled": 34,
           "capacity": 39,
+          "note": "",
+          "instructor": "Yihyun Lim",
           "credits": 2
         },
         {
@@ -32,6 +1062,8 @@
           "title": "Innovation Practicum",
           "enrolled": 11,
           "capacity": 20,
+          "note": "",
+          "instructor": "Patrick Dent",
           "credits": 0
         },
         {
@@ -42,6 +1074,8 @@
           "title": "Designing Brand Identity for Startups",
           "enrolled": 18,
           "capacity": 24,
+          "note": "",
+          "instructor": "Stephen Child",
           "credits": 2
         },
         {
@@ -52,6 +1086,8 @@
           "title": "Inclusive Design and Design Allyship",
           "enrolled": 22,
           "capacity": 30,
+          "note": "",
+          "instructor": "Davina Wolter",
           "credits": 2
         },
         {
@@ -62,6 +1098,8 @@
           "title": "Product Design for User Experience",
           "enrolled": 16,
           "capacity": 25,
+          "note": "",
+          "instructor": "Chris Swain",
           "credits": 4
         },
         {
@@ -72,6 +1110,8 @@
           "title": "Product Design for User Experience",
           "enrolled": 38,
           "capacity": 42,
+          "note": "",
+          "instructor": "Chris Swain",
           "credits": 4
         },
         {
@@ -82,6 +1122,8 @@
           "title": "Physical Product Design",
           "enrolled": 12,
           "capacity": 40,
+          "note": "",
+          "instructor": "Safir Bellali",
           "credits": 4
         },
         {
@@ -92,6 +1134,8 @@
           "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
           "enrolled": 20,
           "capacity": 25,
+          "note": "",
+          "instructor": "Monica Pa Moye",
           "credits": 2
         },
         {
@@ -102,6 +1146,8 @@
           "title": "Technology Essentials",
           "enrolled": 39,
           "capacity": 40,
+          "note": "",
+          "instructor": "Patrick Dent",
           "credits": 4
         },
         {
@@ -112,6 +1158,8 @@
           "title": "Designing Networked Objects: From IoT to Smart Environments",
           "enrolled": 4,
           "capacity": 25,
+          "note": "",
+          "instructor": "Aaron Siegel",
           "credits": 4
         },
         {
@@ -122,6 +1170,8 @@
           "title": "Designing Networked Objects: From IoT to Smart Environments",
           "enrolled": 17,
           "capacity": 32,
+          "note": "",
+          "instructor": "Aaron Siegel",
           "credits": 4
         },
         {
@@ -132,6 +1182,8 @@
           "title": "Extended Reality Development",
           "enrolled": 17,
           "capacity": 24,
+          "note": "",
+          "instructor": "John Bruneau",
           "credits": 4
         },
         {
@@ -142,6 +1194,8 @@
           "title": "Introduction to Machine Intelligence",
           "enrolled": 8,
           "capacity": 20,
+          "note": "",
+          "instructor": "Thanassis Rikakis",
           "credits": 4
         },
         {
@@ -152,6 +1206,8 @@
           "title": "Augmented Intelligence",
           "enrolled": 24,
           "capacity": 32,
+          "note": "",
+          "instructor": "Tamim Ahmed",
           "credits": 4
         },
         {
@@ -162,6 +1218,8 @@
           "title": "Integrative Project",
           "enrolled": 12,
           "capacity": 32,
+          "note": "Prototyping for XR Wearables",
+          "instructor": "Carsten Becker",
           "credits": 3
         },
         {
@@ -172,6 +1230,8 @@
           "title": "Integrative Project",
           "enrolled": 24,
           "capacity": 32,
+          "note": "Modern Brand and Community Playbook",
+          "instructor": "Tina Sharkey",
           "credits": 3
         },
         {
@@ -182,6 +1242,8 @@
           "title": "Integrative Studio",
           "enrolled": 17,
           "capacity": 29,
+          "note": "Designing Emerging Possibilities",
+          "instructor": "Yihyun Lim",
           "credits": 2
         },
         {
@@ -192,6 +1254,8 @@
           "title": "Integrative Studio",
           "enrolled": 31,
           "capacity": 32,
+          "note": "Constructing Experiences",
+          "instructor": "Davina Wolter",
           "credits": 2
         },
         {
@@ -202,6 +1266,8 @@
           "title": "Design Strategy for Innovation",
           "enrolled": 24,
           "capacity": 35,
+          "note": "",
+          "instructor": "Yihyun Lim",
           "credits": 4
         },
         {
@@ -212,6 +1278,8 @@
           "title": "Narratives and Interactive Storytelling",
           "enrolled": 33,
           "capacity": 36,
+          "note": "",
+          "instructor": "Yihyun Lim",
           "credits": 4
         },
         {
@@ -222,6 +1290,8 @@
           "title": "Materials Science for Product Design",
           "enrolled": 13,
           "capacity": 22,
+          "note": "",
+          "instructor": "Sreejesh Moolayadukkam",
           "credits": 4
         },
         {
@@ -232,6 +1302,8 @@
           "title": "Embedded Computing for Human Performance",
           "enrolled": 14,
           "capacity": 24,
+          "note": "",
+          "instructor": "John Bruneau",
           "credits": 4
         },
         {
@@ -242,6 +1314,8 @@
           "title": "Social Media Incubator: Data-Driven Growth for Founders",
           "enrolled": 35,
           "capacity": 35,
+          "note": "",
+          "instructor": "Thomas Dadourian",
           "credits": 2
         },
         {
@@ -252,6 +1326,8 @@
           "title": "Social Media Incubator: Data-Driven Growth for Founders",
           "enrolled": 15,
           "capacity": 15,
+          "note": "",
+          "instructor": "Thomas Dadourian",
           "credits": 2
         },
         {
@@ -262,6 +1338,8 @@
           "title": "Capstone",
           "enrolled": 2,
           "capacity": 25,
+          "note": "",
+          "instructor": "Matthew Manos",
           "credits": 4
         },
         {
@@ -272,6 +1350,8 @@
           "title": "Capstone",
           "enrolled": 13,
           "capacity": 30,
+          "note": "",
+          "instructor": "Matthew Manos",
           "credits": 4
         },
         {
@@ -282,6 +1362,8 @@
           "title": "Directed Research",
           "enrolled": 1,
           "capacity": 1,
+          "note": "",
+          "instructor": "Keanan Duffty",
           "credits": null
         },
         {
@@ -292,6 +1374,8 @@
           "title": "Directed Research",
           "enrolled": 1,
           "capacity": 1,
+          "note": "",
+          "instructor": "John Bruneau",
           "credits": null
         },
         {
@@ -302,6 +1386,8 @@
           "title": "Directed Research",
           "enrolled": 0,
           "capacity": 1,
+          "note": "",
+          "instructor": "Yihyun Lim",
           "credits": null
         },
         {
@@ -312,6 +1398,8 @@
           "title": "Future Fashion - Sustainable Systems and Strategies",
           "enrolled": 22,
           "capacity": 32,
+          "note": "",
+          "instructor": "Keanan Duffty",
           "credits": 4
         },
         {
@@ -322,6 +1410,8 @@
           "title": "Future Fashion - Sustainable Systems and Strategies",
           "enrolled": 8,
           "capacity": 25,
+          "note": "",
+          "instructor": "Keanan Duffty",
           "credits": 4
         },
         {
@@ -332,6 +1422,8 @@
           "title": "Special Topics",
           "enrolled": 30,
           "capacity": 32,
+          "note": "Building the Detective Lab - A 15-Week Studio for Designing  an Agentic AI for Investigative Learning                    ",
+          "instructor": "Doug Thomas",
           "credits": 2
         },
         {
@@ -342,6 +1434,8 @@
           "title": "Special Topics",
           "enrolled": 11,
           "capacity": 40,
+          "note": "Research Lab in Human-Technology Interaction: Social         Computing for Collaborative Work                            ",
+          "instructor": "SeoYoon Sung",
           "credits": 4
         },
         {
@@ -352,6 +1446,8 @@
           "title": "Special Topics",
           "enrolled": 7,
           "capacity": 12,
+          "note": "Crowdfunding for Founders: Validation, Advertising, and GTM  Launch Strategy                                             ",
+          "instructor": "Thomas Dadourian",
           "credits": 2
         },
         {
@@ -362,6 +1458,8 @@
           "title": "Special Topics",
           "enrolled": 25,
           "capacity": 28,
+          "note": "Crowdfunding for Founders: Validation, Advertising and GTM   Launch Strategy                                             ",
+          "instructor": "Thomas Dadourian",
           "credits": 2
         },
         {
@@ -372,6 +1470,8 @@
           "title": "Special Topics",
           "enrolled": 13,
           "capacity": 30,
+          "note": "Product Management for Challenge-Based Innovation",
+          "instructor": "Michael Kanazawa",
           "credits": 4
         },
         {
@@ -382,6 +1482,8 @@
           "title": "Special Topics",
           "enrolled": 3,
           "capacity": 9,
+          "note": "HTI Lab Supervised Research",
+          "instructor": "Thanassis Rikakis",
           "credits": 2
         },
         {
@@ -392,6 +1494,8 @@
           "title": "Special Topics",
           "enrolled": 5,
           "capacity": 9,
+          "note": "HTI Lab Supervised Research",
+          "instructor": "Thanassis Rikakis",
           "credits": 2
         },
         {
@@ -402,6 +1506,8 @@
           "title": "Innovators Forum",
           "enrolled": 70,
           "capacity": 90,
+          "note": "",
+          "instructor": "Stephen Child, Thomas Dadourian",
           "credits": 2
         },
         {
@@ -412,6 +1518,8 @@
           "title": "Rapid Visualization",
           "enrolled": 18,
           "capacity": 32,
+          "note": "",
+          "instructor": "Kia McCormick",
           "credits": 4
         },
         {
@@ -422,6 +1530,8 @@
           "title": "Digital Toolbox: Motion Graphics",
           "enrolled": 24,
           "capacity": 24,
+          "note": "",
+          "instructor": "Aaron Siegel",
           "credits": 2
         },
         {
@@ -432,6 +1542,8 @@
           "title": "Disruptive Innovation",
           "enrolled": 10,
           "capacity": 76,
+          "note": "",
+          "instructor": "Chris Swain",
           "credits": 4
         },
         {
@@ -442,6 +1554,8 @@
           "title": "Operations Management and Finance for Challenge-Based Innova",
           "enrolled": 23,
           "capacity": 76,
+          "note": "",
+          "instructor": "Eric Quick",
           "credits": 4
         },
         {
@@ -452,6 +1566,8 @@
           "title": "Digital Toolbox: Computational Visual Design",
           "enrolled": 10,
           "capacity": 32,
+          "note": "",
+          "instructor": "Aaron Siegel",
           "credits": 2
         },
         {
@@ -462,6 +1578,8 @@
           "title": "Modeling Products with Solidworks",
           "enrolled": 21,
           "capacity": 32,
+          "note": "",
+          "instructor": "Kia McCormick",
           "credits": 2
         },
         {
@@ -472,6 +1590,8 @@
           "title": "Narrative Technology and the Human Experience",
           "enrolled": 22,
           "capacity": 32,
+          "note": "",
+          "instructor": "Carsten Becker",
           "credits": 4
         },
         {
@@ -482,6 +1602,8 @@
           "title": "Introduction to Interactive Physical Computing",
           "enrolled": 32,
           "capacity": 32,
+          "note": "",
+          "instructor": "John Bruneau",
           "credits": 4
         },
         {
@@ -492,6 +1614,8 @@
           "title": "Fundamentals of Product Design",
           "enrolled": 31,
           "capacity": 32,
+          "note": "",
+          "instructor": "Grant Delgatty",
           "credits": 4
         },
         {
@@ -502,6 +1626,8 @@
           "title": "Fundamentals of Product Design",
           "enrolled": 17,
           "capacity": 32,
+          "note": "",
+          "instructor": "Safir Bellali",
           "credits": 4
         },
         {
@@ -512,6 +1638,8 @@
           "title": "Introduction to Healthcare Innovation",
           "enrolled": 26,
           "capacity": 32,
+          "note": "",
+          "instructor": "Armine Lulejian",
           "credits": 4
         },
         {
@@ -522,6 +1650,8 @@
           "title": "Designing Interactive Data Systems",
           "enrolled": 48,
           "capacity": 70,
+          "note": "",
+          "instructor": "Patrick Dent",
           "credits": 4
         },
         {
@@ -532,6 +1662,8 @@
           "title": "Information Design",
           "enrolled": 19,
           "capacity": 24,
+          "note": "",
+          "instructor": "Aaron Siegel",
           "credits": 4
         },
         {
@@ -542,6 +1674,8 @@
           "title": "Constructing Experiences",
           "enrolled": 37,
           "capacity": 64,
+          "note": "",
+          "instructor": "Davina Wolter",
           "credits": 4
         },
         {
@@ -552,6 +1686,8 @@
           "title": "Constructing Digital Worlds",
           "enrolled": 19,
           "capacity": 32,
+          "note": "",
+          "instructor": "Adam Hughes",
           "credits": 4
         },
         {
@@ -562,6 +1698,8 @@
           "title": "Punk, Counterculture, and the Do-It-Yourself (DIY) Ethos",
           "enrolled": 27,
           "capacity": 93,
+          "note": "",
+          "instructor": "Keanan Duffty",
           "credits": 4
         },
         {
@@ -572,6 +1710,8 @@
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
           "enrolled": 119,
           "capacity": 160,
+          "note": "",
+          "instructor": "Doug Thomas",
           "credits": 4
         },
         {
@@ -582,6 +1722,8 @@
           "title": "The Practice of Design: Ideation to Innovation",
           "enrolled": 20,
           "capacity": 32,
+          "note": "",
+          "instructor": "Olamiposi Somoye",
           "credits": 4
         },
         {
@@ -592,6 +1734,8 @@
           "title": "Human Technology Interaction and the User Experience",
           "enrolled": 14,
           "capacity": 32,
+          "note": "",
+          "instructor": "SeoYoon Sung",
           "credits": 4
         },
         {
@@ -602,6 +1746,8 @@
           "title": "Design Strategy: Problem Solving for Organizations",
           "enrolled": 72,
           "capacity": 90,
+          "note": "",
+          "instructor": "Matthew Manos",
           "credits": 4
         },
         {
@@ -612,6 +1758,8 @@
           "title": "Purpose-Driven Innovation Incubator",
           "enrolled": 31,
           "capacity": 40,
+          "note": "",
+          "instructor": "Chris Swain",
           "credits": 2
         },
         {
@@ -622,6 +1770,8 @@
           "title": "Purpose-Driven Innovation Incubator",
           "enrolled": 12,
           "capacity": 25,
+          "note": "",
+          "instructor": "Chris Swain",
           "credits": 2
         },
         {
@@ -632,6 +1782,8 @@
           "title": "Innovation Practicum",
           "enrolled": 1,
           "capacity": 20,
+          "note": "",
+          "instructor": "Patrick Dent",
           "credits": 0
         },
         {
@@ -642,6 +1794,8 @@
           "title": "Professional Internship",
           "enrolled": 1,
           "capacity": 10,
+          "note": "",
+          "instructor": "Patrick Dent",
           "credits": null
         },
         {
@@ -652,6 +1806,8 @@
           "title": "Collaborative Prototyping in Health Innovation",
           "enrolled": 22,
           "capacity": 24,
+          "note": "",
+          "instructor": "Thanassis Rikakis",
           "credits": 4
         },
         {
@@ -662,6 +1818,8 @@
           "title": "Designing Products For Licensing",
           "enrolled": 27,
           "capacity": 40,
+          "note": "",
+          "instructor": "Grant Delgatty",
           "credits": 4
         },
         {
@@ -672,6 +1830,8 @@
           "title": "The Garage Experience",
           "enrolled": 50,
           "capacity": 54,
+          "note": "",
+          "instructor": "Stephen Child, Thomas Dadourian",
           "credits": 4
         },
         {
@@ -682,6 +1842,8 @@
           "title": "Directed Research",
           "enrolled": 1,
           "capacity": 1,
+          "note": "",
+          "instructor": "TBD",
           "credits": null
         },
         {
@@ -692,6 +1854,8 @@
           "title": "Directed Research",
           "enrolled": 1,
           "capacity": 1,
+          "note": "",
+          "instructor": "Sreejesh Moolayadukkam",
           "credits": null
         }
       ],
@@ -735,869 +1899,7 @@
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
       "commit": "2f4328677a5d8ef8d4bced307cd2cbe816558a22",
       "snapshotAt": "2026-12-19T11:03:34.000Z",
-      "importedAt": "2026-12-19T11:09:28.731Z",
-      "error": null
-    },
-    "fall": {
-      "rows": [
-        {
-          "id": "20263:10200",
-          "section": "10200",
-          "prefix": "ACAD",
-          "number": "174",
-          "title": "Innovators Forum",
-          "enrolled": 75,
-          "capacity": 75,
-          "credits": 2
-        },
-        {
-          "id": "20263:10203",
-          "section": "10203",
-          "prefix": "ACAD",
-          "number": "176",
-          "title": "Rapid Visualization",
-          "enrolled": 19,
-          "capacity": 19,
-          "credits": 4
-        },
-        {
-          "id": "20263:10201",
-          "section": "10201",
-          "prefix": "ACAD",
-          "number": "176",
-          "title": "Rapid Visualization",
-          "enrolled": 32,
-          "capacity": 32,
-          "credits": 4
-        },
-        {
-          "id": "20263:10202",
-          "section": "10202",
-          "prefix": "ACAD",
-          "number": "176",
-          "title": "Rapid Visualization",
-          "enrolled": 32,
-          "capacity": 32,
-          "credits": 4
-        },
-        {
-          "id": "20263:10204",
-          "section": "10204",
-          "prefix": "ACAD",
-          "number": "177",
-          "title": "Digital Toolbox: Design",
-          "enrolled": 16,
-          "capacity": 32,
-          "credits": 2
-        },
-        {
-          "id": "20263:10211",
-          "section": "10211",
-          "prefix": "ACAD",
-          "number": "182",
-          "title": "Disruptive Validation",
-          "enrolled": 12,
-          "capacity": 32,
-          "credits": 4
-        },
-        {
-          "id": "20263:10210",
-          "section": "10210",
-          "prefix": "ACAD",
-          "number": "183",
-          "title": "Product Management for Challenge-Based Innovation",
-          "enrolled": 76,
-          "capacity": 76,
-          "credits": 4
-        },
-        {
-          "id": "20263:10212",
-          "section": "10212",
-          "prefix": "ACAD",
-          "number": "185",
-          "title": "Analytics and Marketing for Challenge-Based Innovation",
-          "enrolled": 42,
-          "capacity": 80,
-          "credits": 4
-        },
-        {
-          "id": "20263:10215",
-          "section": "10215",
-          "prefix": "ACAD",
-          "number": "188",
-          "title": "Modeling Products with Solidworks",
-          "enrolled": 28,
-          "capacity": 32,
-          "credits": 2
-        },
-        {
-          "id": "20263:10217",
-          "section": "10217",
-          "prefix": "ACAD",
-          "number": "189",
-          "title": "3D Tools for Product Design",
-          "enrolled": 14,
-          "capacity": 32,
-          "credits": 2
-        },
-        {
-          "id": "20263:10218",
-          "section": "10218",
-          "prefix": "ACAD",
-          "number": "190",
-          "title": "Making with Materials",
-          "enrolled": 26,
-          "capacity": 32,
-          "credits": 2
-        },
-        {
-          "id": "20263:10219",
-          "section": "10219",
-          "prefix": "ACAD",
-          "number": "191",
-          "title": "Python for Machine Intelligence",
-          "enrolled": 30,
-          "capacity": 40,
-          "credits": 2
-        },
-        {
-          "id": "20263:10225",
-          "section": "10225",
-          "prefix": "ACAD",
-          "number": "217",
-          "title": "Extended Reality Design",
-          "enrolled": 15,
-          "capacity": 30,
-          "credits": 4
-        },
-        {
-          "id": "20263:10227",
-          "section": "10227",
-          "prefix": "ACAD",
-          "number": "230",
-          "title": "Introduction to Interactive Physical Computing",
-          "enrolled": 30,
-          "capacity": 32,
-          "credits": 4
-        },
-        {
-          "id": "20263:10231",
-          "section": "10231",
-          "prefix": "ACAD",
-          "number": "245",
-          "title": "Fundamentals of Product Design",
-          "enrolled": 17,
-          "capacity": 35,
-          "credits": 4
-        },
-        {
-          "id": "20263:10232",
-          "section": "10232",
-          "prefix": "ACAD",
-          "number": "245",
-          "title": "Fundamentals of Product Design",
-          "enrolled": 20,
-          "capacity": 35,
-          "credits": 4
-        },
-        {
-          "id": "20263:10238",
-          "section": "10238",
-          "prefix": "ACAD",
-          "number": "274",
-          "title": "Designing Interactive Data Systems",
-          "enrolled": 24,
-          "capacity": 40,
-          "credits": 4
-        },
-        {
-          "id": "20263:10242",
-          "section": "10242",
-          "prefix": "ACAD",
-          "number": "276",
-          "title": "Dev II",
-          "enrolled": 18,
-          "capacity": 40,
-          "credits": 4
-        },
-        {
-          "id": "20263:10253",
-          "section": "10253",
-          "prefix": "ACAD",
-          "number": "309g",
-          "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 138,
-          "capacity": 140,
-          "credits": 4
-        },
-        {
-          "id": "20263:10248",
-          "section": "10248",
-          "prefix": "ACAD",
-          "number": "324g",
-          "title": "The Practice of Design: Ideation to Innovation",
-          "enrolled": 44,
-          "capacity": 44,
-          "credits": 4
-        },
-        {
-          "id": "20263:10249",
-          "section": "10249",
-          "prefix": "ACAD",
-          "number": "324g",
-          "title": "The Practice of Design: Ideation to Innovation",
-          "enrolled": 35,
-          "capacity": 40,
-          "credits": 4
-        },
-        {
-          "id": "20263:10250",
-          "section": "10250",
-          "prefix": "ACAD",
-          "number": "325",
-          "title": "Human Technology Interaction and the User Experience",
-          "enrolled": 22,
-          "capacity": 40,
-          "credits": 4
-        },
-        {
-          "id": "20263:10269",
-          "section": "10269",
-          "prefix": "ACAD",
-          "number": "376",
-          "title": "Industry Practicum I: Designing and Implementing Real-World Solutions",
-          "enrolled": 74,
-          "capacity": 77,
-          "credits": 4
-        },
-        {
-          "id": "20263:10256",
-          "section": "10256",
-          "prefix": "ACAD",
-          "number": "406",
-          "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 41,
-          "capacity": 45,
-          "credits": 2
-        },
-        {
-          "id": "20263:10257",
-          "section": "10257",
-          "prefix": "ACAD",
-          "number": "406",
-          "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 7,
-          "capacity": 10,
-          "credits": 2
-        },
-        {
-          "id": "20263:10259",
-          "section": "10259",
-          "prefix": "ACAD",
-          "number": "419",
-          "title": "Professional Internship",
-          "enrolled": 10,
-          "capacity": 10,
-          "credits": null
-        },
-        {
-          "id": "20263:10280",
-          "section": "10280",
-          "prefix": "ACAD",
-          "number": "444",
-          "title": "Designing Products for Industry",
-          "enrolled": 36,
-          "capacity": 36,
-          "credits": 4
-        },
-        {
-          "id": "20263:10283",
-          "section": "10283",
-          "prefix": "ACAD",
-          "number": "450",
-          "title": "Industry and Impact Projects",
-          "enrolled": 15,
-          "capacity": 15,
-          "credits": 2
-        },
-        {
-          "id": "20263:10286",
-          "section": "10286",
-          "prefix": "ACAD",
-          "number": "475A",
-          "title": "The Garage Experience",
-          "enrolled": 53,
-          "capacity": 53,
-          "credits": 4
-        },
-        {
-          "id": "20263:10288",
-          "section": "10288",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:10289",
-          "section": "10289",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:10290",
-          "section": "10290",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:10294",
-          "section": "10294",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": 4
-        },
-        {
-          "id": "20263:10295",
-          "section": "10295",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:10292",
-          "section": "10292",
-          "prefix": "ACAD",
-          "number": "499",
-          "title": "Special Topics",
-          "enrolled": 39,
-          "capacity": 40,
-          "credits": 4
-        },
-        {
-          "id": "20263:34062",
-          "section": "34062",
-          "prefix": "IDSN",
-          "number": "515",
-          "title": "Professional Practices Residential",
-          "enrolled": 23,
-          "capacity": 30,
-          "credits": 2
-        },
-        {
-          "id": "20263:34063",
-          "section": "34063",
-          "prefix": "IDSN",
-          "number": "515",
-          "title": "Professional Practices Residential",
-          "enrolled": 33,
-          "capacity": 36,
-          "credits": 2
-        },
-        {
-          "id": "20263:34199",
-          "section": "34199",
-          "prefix": "IDSN",
-          "number": "519",
-          "title": "Professional Internship",
-          "enrolled": 4,
-          "capacity": 10,
-          "credits": 2
-        },
-        {
-          "id": "20263:34060",
-          "section": "34060",
-          "prefix": "IDSN",
-          "number": "521",
-          "title": "Designing Brand Identity for Startups",
-          "enrolled": 32,
-          "capacity": 35,
-          "credits": 2
-        },
-        {
-          "id": "20263:34076",
-          "section": "34076",
-          "prefix": "IDSN",
-          "number": "521",
-          "title": "Designing Brand Identity for Startups",
-          "enrolled": 32,
-          "capacity": 35,
-          "credits": 2
-        },
-        {
-          "id": "20263:34058",
-          "section": "34058",
-          "prefix": "IDSN",
-          "number": "523",
-          "title": "Product Design for User Experience",
-          "enrolled": 45,
-          "capacity": 45,
-          "credits": 4
-        },
-        {
-          "id": "20263:34079",
-          "section": "34079",
-          "prefix": "IDSN",
-          "number": "524",
-          "title": "Physical Product Design",
-          "enrolled": 33,
-          "capacity": 35,
-          "credits": 4
-        },
-        {
-          "id": "20263:34091",
-          "section": "34091",
-          "prefix": "IDSN",
-          "number": "529",
-          "title": "Marketing Strategy for Startups",
-          "enrolled": 36,
-          "capacity": 40,
-          "credits": 3
-        },
-        {
-          "id": "20263:34155",
-          "section": "34155",
-          "prefix": "IDSN",
-          "number": "533",
-          "title": "iOS Application Design and Development",
-          "enrolled": 26,
-          "capacity": 26,
-          "credits": 4
-        },
-        {
-          "id": "20263:34070",
-          "section": "34070",
-          "prefix": "IDSN",
-          "number": "538",
-          "title": "Extended Reality Technologies",
-          "enrolled": 19,
-          "capacity": 32,
-          "credits": 2
-        },
-        {
-          "id": "20263:34094",
-          "section": "34094",
-          "prefix": "IDSN",
-          "number": "538",
-          "title": "Extended Reality Technologies",
-          "enrolled": 13,
-          "capacity": 30,
-          "credits": 2
-        },
-        {
-          "id": "20263:34101",
-          "section": "34101",
-          "prefix": "IDSN",
-          "number": "540",
-          "title": "Processes and Perspectives",
-          "enrolled": 46,
-          "capacity": 55,
-          "credits": 4
-        },
-        {
-          "id": "20263:34080",
-          "section": "34080",
-          "prefix": "IDSN",
-          "number": "540",
-          "title": "Processes and Perspectives",
-          "enrolled": 36,
-          "capacity": 40,
-          "credits": 4
-        },
-        {
-          "id": "20263:34198",
-          "section": "34198",
-          "prefix": "IDSN",
-          "number": "542",
-          "title": "Introduction to Machine Intelligence",
-          "enrolled": 14,
-          "capacity": 26,
-          "credits": 4
-        },
-        {
-          "id": "20263:34197",
-          "section": "34197",
-          "prefix": "IDSN",
-          "number": "542",
-          "title": "Introduction to Machine Intelligence",
-          "enrolled": 7,
-          "capacity": 30,
-          "credits": 4
-        },
-        {
-          "id": "20263:34167",
-          "section": "34167",
-          "prefix": "IDSN",
-          "number": "577",
-          "title": "Finance for Entrepreneurs",
-          "enrolled": 19,
-          "capacity": 25,
-          "credits": 3
-        },
-        {
-          "id": "20263:34147",
-          "section": "34147",
-          "prefix": "IDSN",
-          "number": "577",
-          "title": "Finance for Entrepreneurs",
-          "enrolled": 12,
-          "capacity": 25,
-          "credits": 3
-        },
-        {
-          "id": "20263:34151",
-          "section": "34151",
-          "prefix": "IDSN",
-          "number": "579",
-          "title": "Social Media Incubator: Data-Driven Growth for Founders",
-          "enrolled": 42,
-          "capacity": 44,
-          "credits": 2
-        },
-        {
-          "id": "20263:34150",
-          "section": "34150",
-          "prefix": "IDSN",
-          "number": "579",
-          "title": "Social Media Incubator: Data-Driven Growth for Founders",
-          "enrolled": 30,
-          "capacity": 35,
-          "credits": 2
-        },
-        {
-          "id": "20263:34170",
-          "section": "34170",
-          "prefix": "IDSN",
-          "number": "581",
-          "title": "Introduction to the Global Fashion System",
-          "enrolled": 31,
-          "capacity": 32,
-          "credits": 2
-        },
-        {
-          "id": "20263:34169",
-          "section": "34169",
-          "prefix": "IDSN",
-          "number": "581",
-          "title": "Introduction to the Global Fashion System",
-          "enrolled": 7,
-          "capacity": 20,
-          "credits": 2
-        },
-        {
-          "id": "20263:34172",
-          "section": "34172",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 2,
-          "capacity": 2,
-          "credits": null
-        },
-        {
-          "id": "20263:34173",
-          "section": "34173",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:34174",
-          "section": "34174",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 2,
-          "capacity": 2,
-          "credits": null
-        },
-        {
-          "id": "20263:34175",
-          "section": "34175",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 3,
-          "capacity": 3,
-          "credits": null
-        },
-        {
-          "id": "20263:34191",
-          "section": "34191",
-          "prefix": "IDSN",
-          "number": "597",
-          "title": "Industry Practicum in Fashion Innovation",
-          "enrolled": 39,
-          "capacity": 40,
-          "credits": 4
-        },
-        {
-          "id": "20263:34192",
-          "section": "34192",
-          "prefix": "IDSN",
-          "number": "597",
-          "title": "Industry Practicum in Fashion Innovation",
-          "enrolled": 3,
-          "capacity": 20,
-          "credits": 4
-        },
-        {
-          "id": "20263:34153",
-          "section": "34153",
-          "prefix": "IDSN",
-          "number": "599",
-          "title": "Special Topics",
-          "enrolled": 37,
-          "capacity": 50,
-          "credits": 4
-        },
-        {
-          "id": "20263:34154",
-          "section": "34154",
-          "prefix": "IDSN",
-          "number": "599",
-          "title": "Special Topics",
-          "enrolled": 12,
-          "capacity": 25,
-          "credits": 4
-        },
-        {
-          "id": "20263:34730",
-          "section": "34730",
-          "prefix": "PRIN",
-          "number": "520",
-          "title": "Creators Studio",
-          "enrolled": 15,
-          "capacity": 30,
-          "credits": 4
-        },
-        {
-          "id": "20263:34782",
-          "section": "34782",
-          "prefix": "PRIN",
-          "number": "550",
-          "title": "Industry and Impact Projects",
-          "enrolled": 31,
-          "capacity": 40,
-          "credits": 2
-        },
-        {
-          "id": "20263:34785",
-          "section": "34785",
-          "prefix": "PRIN",
-          "number": "550",
-          "title": "Industry and Impact Projects",
-          "enrolled": 22,
-          "capacity": 30,
-          "credits": 2
-        },
-        {
-          "id": "20263:34176",
-          "section": "34176",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:10297",
-          "section": "10297",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:10298",
-          "section": "10298",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 3,
-          "capacity": 3,
-          "credits": null
-        },
-        {
-          "id": "20263:10299",
-          "section": "10299",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:10291",
-          "section": "10291",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:10255",
-          "section": "10255",
-          "prefix": "ACAD",
-          "number": "490x",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:34180",
-          "section": "34180",
-          "prefix": "IDSN",
-          "number": "518",
-          "title": "Innovation Practicum",
-          "enrolled": 5,
-          "capacity": 10,
-          "credits": null
-        },
-        {
-          "id": "20263:34181",
-          "section": "34181",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:10258",
-          "section": "10258",
-          "prefix": "ACAD",
-          "number": "418",
-          "title": "Innovation Practicum",
-          "enrolled": 3,
-          "capacity": 3,
-          "credits": null
-        },
-        {
-          "id": "20263:34099",
-          "section": "34099",
-          "prefix": "IDSN",
-          "number": "518",
-          "title": "Innovation Practicum",
-          "enrolled": 3,
-          "capacity": 20,
-          "credits": null
-        },
-        {
-          "id": "20263:34097",
-          "section": "34097",
-          "prefix": "IDSN",
-          "number": "519",
-          "title": "Professional Internship",
-          "enrolled": 0,
-          "capacity": 10,
-          "credits": null
-        },
-        {
-          "id": "20263:10262",
-          "section": "10262",
-          "prefix": "ACAD",
-          "number": "419",
-          "title": "Professional Internship",
-          "enrolled": 1,
-          "capacity": 1,
-          "credits": null
-        },
-        {
-          "id": "20263:34096",
-          "section": "34096",
-          "prefix": "IDSN",
-          "number": "518",
-          "title": "Innovation Practicum",
-          "enrolled": 3,
-          "capacity": 20,
-          "credits": null
-        },
-        {
-          "id": "20263:10263",
-          "section": "10263",
-          "prefix": "ACAD",
-          "number": "418",
-          "title": "Innovation Practicum",
-          "enrolled": 3,
-          "capacity": 3,
-          "credits": null
-        },
-        {
-          "id": "20263:34095",
-          "section": "34095",
-          "prefix": "IDSN",
-          "number": "518",
-          "title": "Innovation Practicum",
-          "enrolled": 2,
-          "capacity": 3,
-          "credits": null
-        }
-      ],
-      "totals": {
-        "enrollment": 1781,
-        "capacity": 2289,
-        "available": 508,
-        "sections": 82,
-        "sch": 5711,
-        "omittedSections": 24,
-        "omittedEnrollment": 51
-      },
-      "reference": {
-        "enrollment": 1781,
-        "capacity": 2289,
-        "available": 508,
-        "sections": 82,
-        "sch": 5711,
-        "omittedSections": 24,
-        "omittedEnrollment": 51
-      },
-      "excluded": [
-        {
-          "section": "34782",
-          "reason": "Source marks section excluded"
-        },
-        {
-          "section": "34785",
-          "reason": "Source marks section excluded"
-        }
-      ],
-      "mismatches": [],
-      "snapshot": "December 16, 2026 - 7:17 AM PT (PST) ACAD + IDSN + PRIN update",
-      "label": "Fall 2026",
-      "code": 20263,
-      "repo": "jenellisjuncaj/iya-enrollment-dashboard",
-      "url": "https://iyafallenrollment.netlify.app/",
-      "commit": "c348c5885976692ef62efa45733fd67039bc4974",
-      "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-19T11:09:28.896Z",
+      "importedAt": "2026-12-19T11:32:20.069Z",
       "error": null
     }
   },

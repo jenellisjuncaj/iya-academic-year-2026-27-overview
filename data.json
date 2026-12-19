@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T08:22:19.512Z",
+  "generatedAt": "2026-12-19T11:09:28.896Z",
   "terms": {
     "spring": {
       "rows": [
@@ -20,7 +20,7 @@
           "prefix": "IDSN",
           "number": "515",
           "title": "Professional Practices Residential",
-          "enrolled": 33,
+          "enrolled": 34,
           "capacity": 39,
           "credits": 2
         },
@@ -40,7 +40,7 @@
           "prefix": "IDSN",
           "number": "521",
           "title": "Designing Brand Identity for Startups",
-          "enrolled": 19,
+          "enrolled": 18,
           "capacity": 24,
           "credits": 2
         },
@@ -70,7 +70,7 @@
           "prefix": "IDSN",
           "number": "523",
           "title": "Product Design for User Experience",
-          "enrolled": 39,
+          "enrolled": 38,
           "capacity": 42,
           "credits": 4
         },
@@ -90,7 +90,7 @@
           "prefix": "IDSN",
           "number": "528",
           "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
-          "enrolled": 19,
+          "enrolled": 20,
           "capacity": 25,
           "credits": 2
         },
@@ -140,7 +140,7 @@
           "prefix": "IDSN",
           "number": "542",
           "title": "Introduction to Machine Intelligence",
-          "enrolled": 9,
+          "enrolled": 8,
           "capacity": 20,
           "credits": 4
         },
@@ -170,7 +170,7 @@
           "prefix": "IDSN",
           "number": "545",
           "title": "Integrative Project",
-          "enrolled": 23,
+          "enrolled": 24,
           "capacity": 32,
           "credits": 3
         },
@@ -180,7 +180,7 @@
           "prefix": "IDSN",
           "number": "546",
           "title": "Integrative Studio",
-          "enrolled": 18,
+          "enrolled": 17,
           "capacity": 29,
           "credits": 2
         },
@@ -330,7 +330,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 29,
+          "enrolled": 30,
           "capacity": 32,
           "credits": 2
         },
@@ -380,7 +380,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 2,
+          "enrolled": 3,
           "capacity": 9,
           "credits": 2
         },
@@ -390,7 +390,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 4,
+          "enrolled": 5,
           "capacity": 9,
           "credits": 2
         },
@@ -520,7 +520,7 @@
           "prefix": "ACAD",
           "number": "274",
           "title": "Designing Interactive Data Systems",
-          "enrolled": 47,
+          "enrolled": 48,
           "capacity": 70,
           "credits": 4
         },
@@ -570,7 +570,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 118,
+          "enrolled": 119,
           "capacity": 160,
           "credits": 4
         },
@@ -580,7 +580,7 @@
           "prefix": "ACAD",
           "number": "324",
           "title": "The Practice of Design: Ideation to Innovation",
-          "enrolled": 19,
+          "enrolled": 20,
           "capacity": 32,
           "credits": 4
         },
@@ -690,28 +690,28 @@
           "prefix": "ACAD",
           "number": "490",
           "title": "Directed Research",
-          "enrolled": 0,
+          "enrolled": 1,
           "capacity": 1,
           "credits": null
         }
       ],
       "totals": {
-        "enrollment": 1498,
+        "enrollment": 1504,
         "capacity": 2359,
-        "available": 861,
+        "available": 855,
         "sections": 69,
-        "sch": 4959,
+        "sch": 4972,
         "omittedSections": 6,
-        "omittedEnrollment": 4
+        "omittedEnrollment": 5
       },
       "reference": {
-        "enrollment": 1498,
+        "enrollment": 1504,
         "capacity": 2359,
-        "available": 861,
+        "available": 855,
         "sections": 69,
-        "sch": 4959,
+        "sch": 4972,
         "omittedSections": 6,
-        "omittedEnrollment": 4
+        "omittedEnrollment": 5
       },
       "excluded": [
         {
@@ -728,16 +728,15 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/18/2026, 4:33:13 AM PST",
+      "snapshot": "12/19/2026, 3:03:34 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "5469ed8a22a7f65662d33bf8a9184c26d84cc0c0",
-      "snapshotAt": "2026-12-18T12:33:13.000Z",
-      "importedAt": "2026-12-19T02:24:42.718Z",
-      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
-      "attemptedAt": "2026-12-19T08:22:19.512Z"
+      "commit": "2f4328677a5d8ef8d4bced307cd2cbe816558a22",
+      "snapshotAt": "2026-12-19T11:03:34.000Z",
+      "importedAt": "2026-12-19T11:09:28.731Z",
+      "error": null
     },
     "fall": {
       "rows": [
@@ -1598,13 +1597,9 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-19T02:24:42.645Z",
-      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
-      "attemptedAt": "2026-12-19T08:22:19.512Z"
+      "importedAt": "2026-12-19T11:09:28.896Z",
+      "error": null
     }
   },
-  "errors": [
-    "spring: HTTP 403",
-    "fall: HTTP 403"
-  ]
+  "errors": []
 }

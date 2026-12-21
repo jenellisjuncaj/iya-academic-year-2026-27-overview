@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T09:27:10.248Z",
+  "generatedAt": "2026-12-21T13:59:07.041Z",
   "terms": {
     "spring": {
       "rows": [
@@ -22,7 +22,7 @@
           "prefix": "IDSN",
           "number": "515",
           "title": "Professional Practices Residential",
-          "enrolled": 34,
+          "enrolled": 33,
           "capacity": 39,
           "note": "",
           "instructor": "Yihyun Lim",
@@ -514,7 +514,7 @@
           "prefix": "ACAD",
           "number": "181",
           "title": "Disruptive Innovation",
-          "enrolled": 10,
+          "enrolled": 11,
           "capacity": 76,
           "note": "",
           "instructor": "Chris Swain",
@@ -610,7 +610,7 @@
           "prefix": "ACAD",
           "number": "260",
           "title": "Introduction to Healthcare Innovation",
-          "enrolled": 26,
+          "enrolled": 24,
           "capacity": 32,
           "note": "",
           "instructor": "Armine Lulejian",
@@ -682,7 +682,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 119,
+          "enrolled": 118,
           "capacity": 160,
           "note": "",
           "instructor": "Doug Thomas",
@@ -730,7 +730,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 31,
+          "enrolled": 30,
           "capacity": 40,
           "note": "",
           "instructor": "Chris Swain",
@@ -834,20 +834,20 @@
         }
       ],
       "totals": {
-        "enrollment": 1505,
+        "enrollment": 1501,
         "capacity": 2359,
-        "available": 854,
+        "available": 858,
         "sections": 69,
-        "sch": 4972,
+        "sch": 4960,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
       "reference": {
-        "enrollment": 1505,
+        "enrollment": 1501,
         "capacity": 2359,
-        "available": 854,
+        "available": 858,
         "sections": 69,
-        "sch": 4972,
+        "sch": 4960,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
@@ -866,14 +866,14 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/20/2026, 5:21:43 AM PST",
+      "snapshot": "12/21/2026, 5:57:13 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "e7c068f4e492f97febfa2c2ca5a3a02da646b50b",
-      "snapshotAt": "2026-12-20T13:21:43.000Z",
-      "importedAt": "2026-12-21T09:27:10.135Z",
+      "commit": "499de90105b4fad5984505b7d680050f2b6a045d",
+      "snapshotAt": "2026-12-21T13:57:13.000Z",
+      "importedAt": "2026-12-21T13:59:07.030Z",
       "error": null
     },
     "fall": {
@@ -1899,7 +1899,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-21T09:27:10.248Z",
+      "importedAt": "2026-12-21T13:59:07.041Z",
       "error": null
     }
   },

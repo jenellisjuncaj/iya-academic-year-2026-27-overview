@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:53:05.364Z",
+  "generatedAt": "2026-12-22T02:15:48.254Z",
   "terms": {
     "spring": {
       "rows": [
@@ -873,9 +873,8 @@
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
       "commit": "499de90105b4fad5984505b7d680050f2b6a045d",
       "snapshotAt": "2026-12-21T13:57:13.000Z",
-      "importedAt": "2026-12-21T13:59:07.030Z",
-      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
-      "attemptedAt": "2026-12-21T19:53:05.363Z"
+      "importedAt": "2026-12-22T02:15:48.241Z",
+      "error": null
     },
     "fall": {
       "rows": [
@@ -1900,13 +1899,9 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-21T13:59:07.041Z",
-      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
-      "attemptedAt": "2026-12-21T19:53:05.364Z"
+      "importedAt": "2026-12-22T02:15:48.254Z",
+      "error": null
     }
   },
-  "errors": [
-    "spring: HTTP 403",
-    "fall: HTTP 403"
-  ]
+  "errors": []
 }

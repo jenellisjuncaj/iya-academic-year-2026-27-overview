@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T09:17:42.014Z",
+  "generatedAt": "2026-12-22T16:21:57.766Z",
   "terms": {
     "spring": {
       "rows": [
@@ -106,7 +106,7 @@
           "prefix": "IDSN",
           "number": "528",
           "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
-          "enrolled": 20,
+          "enrolled": 21,
           "capacity": 25,
           "note": "",
           "instructor": "Monica Pa Moye",
@@ -154,7 +154,7 @@
           "prefix": "IDSN",
           "number": "539",
           "title": "Extended Reality Development",
-          "enrolled": 17,
+          "enrolled": 18,
           "capacity": 24,
           "note": "",
           "instructor": "John Bruneau",
@@ -370,7 +370,7 @@
           "prefix": "IDSN",
           "number": "598",
           "title": "Future Fashion - Sustainable Systems and Strategies",
-          "enrolled": 22,
+          "enrolled": 21,
           "capacity": 32,
           "note": "",
           "instructor": "Keanan Duffty",
@@ -394,7 +394,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 30,
+          "enrolled": 31,
           "capacity": 32,
           "note": "Building the Detective Lab - A 15-Week Studio for Designing  an Agentic AI for Investigative Learning                    ",
           "instructor": "Doug Thomas",
@@ -646,7 +646,7 @@
           "prefix": "ACAD",
           "number": "281",
           "title": "Constructing Experiences",
-          "enrolled": 37,
+          "enrolled": 36,
           "capacity": 64,
           "note": "",
           "instructor": "Davina Wolter",
@@ -682,7 +682,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 118,
+          "enrolled": 117,
           "capacity": 160,
           "note": "",
           "instructor": "Doug Thomas",
@@ -730,7 +730,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 30,
+          "enrolled": 31,
           "capacity": 40,
           "note": "",
           "instructor": "Chris Swain",
@@ -742,7 +742,7 @@
           "prefix": "ACAD",
           "number": "406",
           "title": "Purpose-Driven Innovation Incubator",
-          "enrolled": 12,
+          "enrolled": 11,
           "capacity": 25,
           "note": "",
           "instructor": "Chris Swain",
@@ -838,7 +838,7 @@
         "capacity": 2359,
         "available": 858,
         "sections": 69,
-        "sch": 4960,
+        "sch": 4956,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
@@ -847,7 +847,7 @@
         "capacity": 2359,
         "available": 858,
         "sections": 69,
-        "sch": 4960,
+        "sch": 4956,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
@@ -866,16 +866,15 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/21/2026, 5:57:13 AM PST",
+      "snapshot": "12/22/2026, 8:17:34 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "499de90105b4fad5984505b7d680050f2b6a045d",
-      "snapshotAt": "2026-12-21T13:57:13.000Z",
-      "importedAt": "2026-12-22T02:15:48.241Z",
-      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
-      "attemptedAt": "2026-12-22T09:17:42.013Z"
+      "commit": "d106eb4ce00e8ce08cb4f31a79e04b8e1664f9f6",
+      "snapshotAt": "2026-12-22T16:17:34.000Z",
+      "importedAt": "2026-12-22T16:21:57.607Z",
+      "error": null
     },
     "fall": {
       "rows": [
@@ -1900,13 +1899,9 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-22T02:15:48.254Z",
-      "error": "Unable to import latest semester data. Last successful snapshot is retained when available.",
-      "attemptedAt": "2026-12-22T09:17:42.014Z"
+      "importedAt": "2026-12-22T16:21:57.766Z",
+      "error": null
     }
   },
-  "errors": [
-    "spring: HTTP 403",
-    "fall: HTTP 403"
-  ]
+  "errors": []
 }

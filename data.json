@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T14:57:52.730Z",
+  "generatedAt": "2026-12-25T20:43:29.075Z",
   "terms": {
     "spring": {
       "rows": [
@@ -873,7 +873,7 @@
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
       "commit": "1450da0e55c51672c0fb77d6d91849183a9c5f93",
       "snapshotAt": "2026-12-25T14:11:25.000Z",
-      "importedAt": "2026-12-25T14:57:52.588Z",
+      "importedAt": "2026-12-25T20:43:28.784Z",
       "error": null
     },
     "fall": {
@@ -1899,7 +1899,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-25T14:57:52.730Z",
+      "importedAt": "2026-12-25T20:43:29.075Z",
       "error": null
     }
   },

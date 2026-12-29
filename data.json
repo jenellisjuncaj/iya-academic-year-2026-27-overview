@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T13:47:38.739Z",
+  "generatedAt": "2026-12-29T14:50:49.638Z",
   "terms": {
     "spring": {
       "rows": [
@@ -46,7 +46,7 @@
           "prefix": "IDSN",
           "number": "521",
           "title": "Designing Brand Identity for Startups",
-          "enrolled": 20,
+          "enrolled": 21,
           "capacity": 24,
           "note": "",
           "instructor": "Stephen Child",
@@ -166,7 +166,7 @@
           "prefix": "IDSN",
           "number": "542",
           "title": "Introduction to Machine Intelligence",
-          "enrolled": 9,
+          "enrolled": 10,
           "capacity": 20,
           "note": "",
           "instructor": "Thanassis Rikakis",
@@ -250,7 +250,7 @@
           "prefix": "IDSN",
           "number": "560",
           "title": "Narratives and Interactive Storytelling",
-          "enrolled": 35,
+          "enrolled": 36,
           "capacity": 36,
           "note": "",
           "instructor": "Yihyun Lim",
@@ -310,7 +310,7 @@
           "prefix": "IDSN",
           "number": "585",
           "title": "Capstone",
-          "enrolled": 3,
+          "enrolled": 4,
           "capacity": 25,
           "note": "",
           "instructor": "Matthew Manos",
@@ -550,7 +550,7 @@
           "prefix": "ACAD",
           "number": "188",
           "title": "Modeling Products with Solidworks",
-          "enrolled": 21,
+          "enrolled": 22,
           "capacity": 32,
           "note": "",
           "instructor": "Kia McCormick",
@@ -610,7 +610,7 @@
           "prefix": "ACAD",
           "number": "260",
           "title": "Introduction to Healthcare Innovation",
-          "enrolled": 24,
+          "enrolled": 23,
           "capacity": 32,
           "note": "",
           "instructor": "Armine Lulejian",
@@ -682,7 +682,7 @@
           "prefix": "ACAD",
           "number": "309",
           "title": "Dreams and Madness: The Art of Japan's Golden Age of Animation",
-          "enrolled": 120,
+          "enrolled": 118,
           "capacity": 160,
           "note": "",
           "instructor": "Doug Thomas",
@@ -834,20 +834,20 @@
         }
       ],
       "totals": {
-        "enrollment": 1518,
+        "enrollment": 1520,
         "capacity": 2359,
-        "available": 841,
+        "available": 839,
         "sections": 69,
-        "sch": 5018,
+        "sch": 5022,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
       "reference": {
-        "enrollment": 1518,
+        "enrollment": 1520,
         "capacity": 2359,
-        "available": 841,
+        "available": 839,
         "sections": 69,
-        "sch": 5018,
+        "sch": 5022,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
@@ -866,14 +866,14 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/28/2026, 11:48:43 AM PST",
+      "snapshot": "12/29/2026, 6:50:03 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "60362e144025f461c0c956b51ecc169fc0b0fad0",
-      "snapshotAt": "2026-12-28T19:48:43.000Z",
-      "importedAt": "2026-12-29T13:47:38.657Z",
+      "commit": "8a763767fc0903fb83e382a85801843a44c37cb0",
+      "snapshotAt": "2026-12-29T14:50:03.000Z",
+      "importedAt": "2026-12-29T14:50:49.470Z",
       "error": null
     },
     "fall": {
@@ -1899,7 +1899,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-29T13:47:38.739Z",
+      "importedAt": "2026-12-29T14:50:49.638Z",
       "error": null
     }
   },

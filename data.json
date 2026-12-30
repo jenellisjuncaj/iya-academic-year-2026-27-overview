@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T23:07:28.178Z",
+  "generatedAt": "2026-12-30T23:51:37.573Z",
   "terms": {
     "spring": {
       "rows": [
@@ -118,7 +118,7 @@
           "prefix": "IDSN",
           "number": "530",
           "title": "Technology Essentials",
-          "enrolled": 39,
+          "enrolled": 38,
           "capacity": 40,
           "note": "",
           "instructor": "Patrick Dent",
@@ -154,7 +154,7 @@
           "prefix": "IDSN",
           "number": "539",
           "title": "Extended Reality Development",
-          "enrolled": 18,
+          "enrolled": 17,
           "capacity": 24,
           "note": "",
           "instructor": "John Bruneau",
@@ -442,7 +442,7 @@
           "prefix": "IDSN",
           "number": "599",
           "title": "Special Topics",
-          "enrolled": 13,
+          "enrolled": 14,
           "capacity": 30,
           "note": "Product Management for Challenge-Based Innovation",
           "instructor": "Michael Kanazawa",
@@ -538,7 +538,7 @@
           "prefix": "ACAD",
           "number": "186",
           "title": "Digital Toolbox: Computational Visual Design",
-          "enrolled": 11,
+          "enrolled": 10,
           "capacity": 32,
           "note": "",
           "instructor": "Aaron Siegel",
@@ -550,7 +550,7 @@
           "prefix": "ACAD",
           "number": "188",
           "title": "Modeling Products with Solidworks",
-          "enrolled": 22,
+          "enrolled": 23,
           "capacity": 32,
           "note": "",
           "instructor": "Kia McCormick",
@@ -598,7 +598,7 @@
           "prefix": "ACAD",
           "number": "245",
           "title": "Fundamentals of Product Design",
-          "enrolled": 15,
+          "enrolled": 14,
           "capacity": 32,
           "note": "",
           "instructor": "Safir Bellali",
@@ -634,7 +634,7 @@
           "prefix": "ACAD",
           "number": "280",
           "title": "Information Design",
-          "enrolled": 20,
+          "enrolled": 19,
           "capacity": 24,
           "note": "",
           "instructor": "Aaron Siegel",
@@ -834,20 +834,20 @@
         }
       ],
       "totals": {
-        "enrollment": 1520,
+        "enrollment": 1517,
         "capacity": 2359,
-        "available": 839,
+        "available": 842,
         "sections": 69,
-        "sch": 5022,
+        "sch": 5010,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
       "reference": {
-        "enrollment": 1520,
+        "enrollment": 1517,
         "capacity": 2359,
-        "available": 839,
+        "available": 842,
         "sections": 69,
-        "sch": 5022,
+        "sch": 5010,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
@@ -866,14 +866,14 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/29/2026, 6:50:03 AM PST",
+      "snapshot": "12/30/2026, 3:07:33 PM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "92fcb9a7bb77c51dcf7f42b446452612b2781313",
-      "snapshotAt": "2026-12-29T14:50:03.000Z",
-      "importedAt": "2026-12-30T23:07:27.776Z",
+      "commit": "963f6e0718c0f81f41e5781f890b1565e4838372",
+      "snapshotAt": "2026-12-30T23:07:33.000Z",
+      "importedAt": "2026-12-30T23:51:37.565Z",
       "error": null
     },
     "fall": {
@@ -1899,7 +1899,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-30T23:07:28.178Z",
+      "importedAt": "2026-12-30T23:51:37.573Z",
       "error": null
     }
   },

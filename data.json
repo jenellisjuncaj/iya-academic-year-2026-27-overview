@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:39:43.644Z",
+  "generatedAt": "2026-12-30T23:07:28.178Z",
   "terms": {
     "spring": {
       "rows": [
@@ -871,9 +871,9 @@
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "8a763767fc0903fb83e382a85801843a44c37cb0",
+      "commit": "92fcb9a7bb77c51dcf7f42b446452612b2781313",
       "snapshotAt": "2026-12-29T14:50:03.000Z",
-      "importedAt": "2026-12-30T09:39:43.356Z",
+      "importedAt": "2026-12-30T23:07:27.776Z",
       "error": null
     },
     "fall": {
@@ -1899,7 +1899,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2026-12-30T09:39:43.644Z",
+      "importedAt": "2026-12-30T23:07:28.178Z",
       "error": null
     }
   },

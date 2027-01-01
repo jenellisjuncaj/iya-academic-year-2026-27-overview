@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T11:34:11.989Z",
+  "generatedAt": "2027-01-01T17:23:15.352Z",
   "terms": {
     "spring": {
       "rows": [
@@ -58,7 +58,7 @@
           "prefix": "IDSN",
           "number": "522",
           "title": "Inclusive Design and Design Allyship",
-          "enrolled": 23,
+          "enrolled": 24,
           "capacity": 30,
           "note": "",
           "instructor": "Davina Wolter",
@@ -70,7 +70,7 @@
           "prefix": "IDSN",
           "number": "523",
           "title": "Product Design for User Experience",
-          "enrolled": 15,
+          "enrolled": 14,
           "capacity": 25,
           "note": "",
           "instructor": "Chris Swain",
@@ -238,7 +238,7 @@
           "prefix": "IDSN",
           "number": "551",
           "title": "Design Strategy for Innovation",
-          "enrolled": 24,
+          "enrolled": 25,
           "capacity": 35,
           "note": "",
           "instructor": "Yihyun Lim",
@@ -490,7 +490,7 @@
           "prefix": "ACAD",
           "number": "176",
           "title": "Rapid Visualization",
-          "enrolled": 18,
+          "enrolled": 19,
           "capacity": 32,
           "note": "",
           "instructor": "Kia McCormick",
@@ -834,20 +834,20 @@
         }
       ],
       "totals": {
-        "enrollment": 1517,
+        "enrollment": 1519,
         "capacity": 2359,
-        "available": 842,
+        "available": 840,
         "sections": 69,
-        "sch": 5012,
+        "sch": 5018,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
       "reference": {
-        "enrollment": 1517,
+        "enrollment": 1519,
         "capacity": 2359,
-        "available": 842,
+        "available": 840,
         "sections": 69,
-        "sch": 5012,
+        "sch": 5018,
         "omittedSections": 6,
         "omittedEnrollment": 6
       },
@@ -866,14 +866,14 @@
         }
       ],
       "mismatches": [],
-      "snapshot": "12/31/2026, 6:46:54 AM PST",
+      "snapshot": "1/1/2027, 9:06:37 AM PST",
       "label": "Spring 2027",
       "code": 20271,
       "repo": "jenellisjuncaj/iya-spring-2027-enrollment-dashboard",
       "url": "https://iya-spring-2027-enrollment.netlify.app/",
-      "commit": "3ae9aa04a2d03d67345b20ff5ec8d43aeafb3482",
-      "snapshotAt": "2026-12-31T14:46:54.000Z",
-      "importedAt": "2027-01-01T11:34:11.858Z",
+      "commit": "ab7fd04c2e215e0374f088cd3d5794e6fd90224a",
+      "snapshotAt": "2027-01-01T17:06:37.000Z",
+      "importedAt": "2027-01-01T17:23:15.286Z",
       "error": null
     },
     "fall": {
@@ -1899,7 +1899,7 @@
       "url": "https://iyafallenrollment.netlify.app/",
       "commit": "c348c5885976692ef62efa45733fd67039bc4974",
       "snapshotAt": "2026-12-16T15:17:00.000Z",
-      "importedAt": "2027-01-01T11:34:11.989Z",
+      "importedAt": "2027-01-01T17:23:15.352Z",
       "error": null
     }
   },
